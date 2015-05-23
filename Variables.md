@@ -4,7 +4,7 @@ Variables make it easier to create a generic, reusable template.
 All variables are available in any text field, but some have a more specific use than others.
 
 ## OS Version
-The following variables separate each part of the source OS version into their own variable.
+The following variables separate each part of the source OS version in their own variable.
 
 | Variable     | Description             | Example Value |
 |:-------------|:------------------------|:--------------|
