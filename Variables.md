@@ -27,10 +27,10 @@ You can change the counter value in the application preferences.
 ## Application
 These variables contain the version of the application that's used to create the NBI.
 
-| Variable     | Description  | Example Value |
-|:-------------|:-------------|:--------------|
-| %DSVERSION%  | Version of DeployStudio Admin used to create NBI   | 1.6.15 |
-| %SIUVERSION% | Version of System Image Utility used to create NBI | 10.10.3 |
+| Variable     | Description                  | Example Value |
+|:-------------|:-----------------------------|:--------------|
+| %DSVERSION%  | DeployStudio Admin Version   | 1.6.15        |
+| %SIUVERSION% | System Image Utility Version | 10.10.3       |
 
 ## Date
 This is a special variable as you can configure it's formatting in the application preferences.
