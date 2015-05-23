@@ -1,5 +1,5 @@
 # Description
-Variables make it easier to create a generic, reusable template.  
+Variables makes it easier to create a generic, reusable template.  
   
 All variables are available in any text field, but some have a more specific use than others.
 
