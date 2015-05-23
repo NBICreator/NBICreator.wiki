@@ -8,36 +8,36 @@ The following variables separate each part of the source OS version in their own
 
 | Variable     | Description             | Example Value |
 |:-------------|:------------------------|:--------------|
-| `%OSVERSION%`  | Source OS Version       | 10.9.5        |
-| `%OSMAJOR% `   | Source OS Major Version | 10            |
-| `%OSMINOR%`    | Source OS Minor Version | 9             |
-| `%OSPATCH%`    | Source OS Patch Version | 5             |
-| `%OSBUILD%`    | Source OS Build Version | 13F34         |
+| `%OSVERSION%`| Source OS Version       | 10.9.5        |
+| `%OSMAJOR% ` | Source OS Major Version | 10            |
+| `%OSMINOR%`  | Source OS Minor Version | 9             |
+| `%OSPATCH%`  | Source OS Patch Version | 5             |
+| `%OSBUILD%`  | Source OS Build Version | 13F34         |
 
 ## Index
 These variables are intended to be used in the NetBoot Image Index field.
 
 | Variable     | Description                                    | Example Value |
 |:-------------|:-----------------------------------------------|:--------------|
-| %COUNTER%    | Counter that increments for each NBI you build | 1             |
-| %OSINDEX%    | An index created from the current OS version   | 1095          |
+| `%COUNTER%`  | Counter that increments for each NBI you build | 1             |
+| `%OSINDEX%`  | An index created from the current OS version   | 1095          |
 
 You can change the counter value in the application preferences.
 
 ## Application
 These variables contain the version of the application that's used to create the NBI.
 
-| Variable     | Description                  | Example Value |
-|:-------------|:-----------------------------|:--------------|
-| %DSVERSION%  | DeployStudio Admin Version   | 1.6.15        |
-| %SIUVERSION% | System Image Utility Version | 10.10.3       |
+| Variable      | Description                  | Example Value |
+|:--------------|:-----------------------------|:--------------|
+| `%DSVERSION%` | DeployStudio Admin Version   | 1.6.15        |
+| `%SIUVERSION%`| System Image Utility Version | 10.10.3       |
 
 ## Date
 This variable allow you to configure it's formatting in the application preferences.
 
 | Variable     | Description  | Example Value |
 |:-------------|:-------------|:--------------|
-| %DATE%       | Current Date | 2015-01-01    |
+| `%DATE%`     | Current Date | 2015-01-01    |
 
 NBICreator uses `NSDateFormatter`'s `-setDateFormat:` method to format the date.  
 The method uses the format patterns from the [Unicode Technical Standard #35](http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_Patterns).  
