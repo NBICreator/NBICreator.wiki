@@ -33,11 +33,11 @@ These variables contain the version of the application that's used to create the
 | %SIUVERSION% | System Image Utility Version | 10.10.3       |
 
 ## Date
-This is a special variable as you can configure it's formatting in the application preferences.
+This variable allow you to configure it's formatting in the application preferences.
 
 | Variable     | Description  | Example Value |
 |:-------------|:-------------|:--------------|
-| %DATE%       | Current date | 2015-01-01    |
+| %DATE%       | Current Date | 2015-01-01    |
 
 NBICreator uses `NSDateFormatter`'s `-setDateFormat:` method to format the date.  
 The method uses the format patterns from the [Unicode Technical Standard #35](http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_Patterns).  
