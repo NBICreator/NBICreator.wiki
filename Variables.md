@@ -19,10 +19,10 @@ These variables are intended to be used in the NetBoot Image Index field.
 
 | Variable     | Description                                    | Example Value |
 |:-------------|:-----------------------------------------------|:--------------|
-| `%COUNTER%`  | Counter that increments for each NBI you build | 1             |
+| `%COUNTER%`  | Counter that increments for each NBI you build* | 1             |
 | `%OSINDEX%`  | An index created from the current OS version   | 1095          |
 
-You can change the counter value in the application preferences.
+*You can change the counter value in the application preferences.
 
 ## Application
 These variables contain the version of the application that's used to create the NBI.
@@ -43,7 +43,7 @@ NBICreator uses `NSDateFormatter`'s `-setDateFormat:` method to format the date.
 The method uses the format patterns from the [Unicode Technical Standard #35](http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_Patterns).  
   
 ### Date Format Examples:
-All examples will display their values for the date: February 28, 2015
+All examples display their values for the date: February 28, 2015
 
 | Format string | Example Value |
 |:--------------|:--------------|
