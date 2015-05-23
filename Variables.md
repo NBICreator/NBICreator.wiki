@@ -25,11 +25,11 @@ These variables are intended to be used in the NetBoot Image Index field.
 You can change the counter value in the application preferences.
 
 ## Application
-These variables contain the current version of the application that's used to create the NBI.
+These variables contain the version of the application that's used to create the NBI.
 
 | Variable     | Description  | Example Value |
 |:-------------|:-------------|:--------------|
-| %DSVERSION%  | Version of DeployStudio Admin used to create NBI | 1.6.15 |
+| %DSVERSION%  | Version of DeployStudio Admin used to create NBI   | 1.6.15 |
 | %SIUVERSION% | Version of System Image Utility used to create NBI | 10.10.3 |
 
 ## Date
