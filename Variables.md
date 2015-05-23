@@ -39,7 +39,7 @@ This is a special variable as you can configure it's formatting in the applicati
 |:-------------|:-------------|:--------------|
 | %DATE%       | Current date | 2015-01-01    |
 
-The application uses `NSDateFormatter`'s `-setDateFormat:` method to format the date.  
+NBICreator uses `NSDateFormatter`'s `-setDateFormat:` method to format the date.  
 The method uses the format patterns from the [Unicode Technical Standard #35](http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_Patterns).  
   
 ### Date Format Examples:
