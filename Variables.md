@@ -20,7 +20,7 @@ These variables are intended to be used in the NetBoot Image Index field.
 | Variable     | Description                                    | Example Value |
 |:-------------|:-----------------------------------------------|:--------------|
 | %COUNTER%    | Counter that increments for each NBI you build | 1             |
-| %OSINDEX%    | An index created from current OS version       | 1095          |
+| %OSINDEX%    | An index created from the current OS version   | 1095          |
 
 You can change the counter value in the application preferences.
 
