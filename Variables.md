@@ -33,7 +33,7 @@ These variables contain the current version of the application that's used to cr
 | %SIUVERSION% | Version of System Image Utility used to create NBI | 10.10.3 |
 
 ## Date
-This is a special variable as you can configure the date formatting in the application preferences.
+This is a special variable as you can configure it's formatting in the application preferences.
 
 | Variable     | Description  | Example Value |
 |:-------------|:-------------|:--------------|
