@@ -8,11 +8,11 @@ The following variables separate each part of the source OS version in their own
 
 | Variable     | Description             | Example Value |
 |:-------------|:------------------------|:--------------|
-| %OSVERSION%  | Source OS Version       | 10.9.5        |
-| %OSMAJOR%    | Source OS Major Version | 10            |
-| %OSMINOR%    | Source OS Minor Version | 9             |
-| %OSPATCH%    | Source OS Patch Version | 5             |
-| %OSBUILD%    | Source OS Build Version | 13F34         |
+| `%OSVERSION%`  | Source OS Version       | 10.9.5        |
+| `%OSMAJOR% `   | Source OS Major Version | 10            |
+| `%OSMINOR%`    | Source OS Minor Version | 9             |
+| `%OSPATCH%`    | Source OS Patch Version | 5             |
+| `%OSBUILD%`    | Source OS Build Version | 13F34         |
 
 ## Index
 These variables are intended to be used in the NetBoot Image Index field.
