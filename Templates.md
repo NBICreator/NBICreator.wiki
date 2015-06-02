@@ -31,7 +31,7 @@ This is a list of all available settings keys and their use:
 |:--------------------|:-----------|:----------------------------------------------|
 | `Default`           | Boolean    | Sets the key '' in NBImageInfo to true        |
 | `Description`       | String     | Sets the key '' in NBImageInfo to description |
-| `DestinationFolder` | String     | Folder where the finished NetBoot Image will be saved |
+| `DestinationFolder` | String     | Folder where the finished NBI will be saved   |
 
 ## DeployStudio
 | Key        | Type       | Description                                |
