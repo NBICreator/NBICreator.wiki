@@ -1,5 +1,11 @@
 ### Introduction
 * 
 
-### NetBoot Image Types
+### Workflows
 * [[NetInstall]]
+* [[DeployStudio]]
+* [[Imagr]]
+
+### Settings
+* [[Templates]]
+* [[Variables]]
