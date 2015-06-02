@@ -17,3 +17,4 @@ Each workflow has their own sub-folder in which NBICreator will search for templ
 The template file is a standard property list file. Many settings are shared for all workflows but there are also some settings that are unique to each workflow. Those settings are always prefixed with the workflow name.
 
 This is a list of all available settings keys and their use:
+
