@@ -7,5 +7,6 @@
 * [[Imagr]]
 
 ### Settings
+* [[General]]
 * [[Templates]]
 * [[Variables]]
