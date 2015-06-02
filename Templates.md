@@ -27,11 +27,11 @@ This is a list of all available settings keys and their use:
 | `Settings` | Dictionary | Dict that holds all NetBoot Image settings |
 
 ## Settings
-| Key                 | Type       | Description                                |
-|:--------------------|:-----------|:-------------------------------------------|
-| `Default`           | Boolean    | Sets the key '' in NBImageInfo to true     |
-| `Description`       | String     | What workflow this template configures     |
-| `DestinationFolder` | String     | Template Version                           |
+| Key                 | Type       | Description                                   |
+|:--------------------|:-----------|:----------------------------------------------|
+| `Default`           | Boolean    | Sets the key '' in NBImageInfo to true        |
+| `Description`       | String     | Sets the key '' in NBImageInfo to description |
+| `DestinationFolder` | String     | Folder where the finished NetBoot Image will be saved |
 
 ## DeployStudio
 | Key        | Type       | Description                                |
