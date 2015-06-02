@@ -18,3 +18,14 @@ The template file is a standard property list file. Many settings are shared for
 
 This is a list of all available settings keys and their use:
 
+## General
+| Key       | Type   | Description                            |
+|:----------|:-------|:-------------------------------------- |
+| `Name`    | String | Name visible in the pop up menu        |
+| `Type`    | String | What workflow this template configures |
+| `Version` | String | Template Version                       |
+
+## Imagr
+| Key                              | Type    | Description |
+|:---------------------------------|:--------|:--------------|
+| `ImagrIncludePreReleaseVersions` | Boolean | Decides if the Imagr version selection should include pre-release version         |
