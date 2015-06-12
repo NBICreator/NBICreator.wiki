@@ -1,5 +1,5 @@
 ### Introduction
-* 
+* [[Getting started with NBICreator]]
 
 ### Workflows
 * [[NetInstall]]
