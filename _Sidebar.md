@@ -1,5 +1,6 @@
 ### Introduction
 * [[Getting started with NBICreator]]
+* [[NetInstall, NetBoot and NetRestore]]
 
 ### Workflows
 * [[NetInstall]]
@@ -10,3 +11,7 @@
 * [[General]]
 * [[Templates]]
 * [[Variables]]
+
+## Related Software
+* [[NBI creation tools]]
+* [[NetBoot Servers]]
