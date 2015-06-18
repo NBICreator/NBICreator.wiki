@@ -1,5 +1,5 @@
 ### Introduction
-* [[Getting started with NBICreator]]
+* [[Getting Started]]
 * [[NetInstall, NetBoot and NetRestore]]
 
 ### NetBoot sets
