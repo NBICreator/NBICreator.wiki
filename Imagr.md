@@ -26,4 +26,4 @@ Select what version should be included in the NetBoot set.
 |:---------------|:------------------------|
 |Latest Release  | Latest release will be downloaded from Imagr GitHub page |
 |Local Version   | A local copy of an Imagr application will be used |
-|`Version Number`| The selected version will be downloaded from Imagr GitHub releases page |
+|`Version Number`| Selected version will be downloaded from Imagr GitHub page |
