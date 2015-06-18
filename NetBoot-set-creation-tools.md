@@ -1,10 +1,10 @@
 Other NetBoot set creation Tools
 
 ####[AutoNBI](https://bitbucket.org/bruienne/autonbi/overview)
-Command Line Tool to create NetInstall Images.
+Python Script to create NetInstall Images.
 
 ####[AutoDSNBI](https://gist.github.com/MagerValp/76aa181cbd2796bab968)
-Script to create DeployStudio NetInstall Images.
+Bash Script to create DeployStudio NetInstall Images.
 
 ####[AutoCasperNBI](https://macmule.com/projects/autocaspernbi/)
 Application to create NetBoot Images for Casper.
