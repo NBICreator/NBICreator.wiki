@@ -25,3 +25,5 @@ When you have downloaded the OS installer application, either select it from the
 ### Settings
 
 ### Templates
+
+### Build
