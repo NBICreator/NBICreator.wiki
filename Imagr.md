@@ -20,7 +20,7 @@ See this page for details about option settings: [[Options]]
 Imagr only require two settings to create a functional Imagr NetBoot set:
 
 ###### Imagr Version
-Select what version should be included in the NetBoot set. If you select LatestRelease
+Select what version should be included in the NetBoot set. 
 
 | Imagr Version  | Description             |
 |:---------------|:------------------------|
