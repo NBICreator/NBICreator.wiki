@@ -18,9 +18,12 @@ See this page for details about option settings: [[Options]]
 
 ##### Imagr Settings
 Imagr only require two settings to create a functional Imagr NetBoot set:
-* Imagr Application
-* Server Configuration URL
 
-|Setting Name  |Description|
-|---------------|-----------|
-| Imagr Version | 
+###### Imagr Version
+Select what version should be included in the NetBoot set. If you select LatestRelease
+
+| Imagr Version    | Description             |
+|:-----------------|:------------------------|
+| `Latest Release` | The latest release will be downloaded from Imagr GitHub releases page |
+| `Local Version`  | A local copy of an Imagr application will be used |
+| `Version Number` | The selected version will be downloaded from Imagr GitHub releases page |
