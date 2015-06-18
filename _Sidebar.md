@@ -9,6 +9,9 @@
 
 ### Settings
 * [[General]]
+* [[Options]]
+
+### Templates
 * [[Templates]]
 * [[Variables]]
 
