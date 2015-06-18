@@ -1,4 +1,4 @@
-Imagr is an application that runs when booted on a NetInstall image to help restore disk images and install packages on a volume.
+Imagr is an application that runs in a NetInstall image to help restore disk images and install packages on a volume.
 
 To read more, visit the projects page on GitHub: [Imagr](https://github.com/grahamgilbert/imagr)
 
