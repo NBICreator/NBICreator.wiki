@@ -13,5 +13,5 @@
 * [[Variables]]
 
 ## Related Software
-* [[NBI creation tools]]
+* [[NetBoot set creation tools]]
 * [[NetBoot Servers]]
