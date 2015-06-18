@@ -2,7 +2,7 @@
 * [[Getting started with NBICreator]]
 * [[NetInstall, NetBoot and NetRestore]]
 
-### NBI Types
+### NetBoot sets
 * [[NetInstall]]
 * [[DeployStudio]]
 * [[Imagr]]
