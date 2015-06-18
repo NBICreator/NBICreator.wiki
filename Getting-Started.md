@@ -1,8 +1,8 @@
 ### NetBoot sets
 Currently NBICreator supports three types of NetBoot sets:
-* NetInstall
-* DeployStudio
-* Imagr
+* [[NetInstall]]
+* [[DeployStudio]]
+* [[Imagr]]
 
 These all have different uses and include different things by default, so you have to choose the one that suits your needs. Read more about each type by clicking on their link.
 
