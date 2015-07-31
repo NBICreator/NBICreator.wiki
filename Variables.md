@@ -31,6 +31,7 @@ These variables contain the version of the application that's used to create the
 |:--------------|:-----------------------------|:--------------|
 | `%DSVERSION%` | DeployStudio Admin Version   | 1.6.15        |
 | `%SIUVERSION%`| System Image Utility Version | 10.10.3       |
+| `%NBCVERSION%`| NBICreator Version           | 1.0           |
 
 ## Date
 This variable allow you to configure it's formatting in the application preferences.
