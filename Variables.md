@@ -17,10 +17,10 @@ The following variables separate each part of the source OS version in their own
 ## Index
 These variables are intended to be used in the NetBoot Image Index field.
 
-| Variable     | Description                                           | Example Value |
-|:-------------|:------------------------------------------------------|:--------------|
-| `%COUNTER%`  | Counter that increments for each NBI using %COUNTER%* | 1             |
-| `%OSINDEX%`  | An index created from the current OS version          | 1095          |
+| Variable     | Description                                     | Example Value |
+|:-------------|:------------------------------------------------|:--------------|
+| `%COUNTER%`  | Counter that increments when used to build NBI* | 1             |
+| `%OSINDEX%`  | An index created from the current OS version    | 1095          |
 
 *You can change the counter value in the application preferences.
 
