@@ -24,7 +24,9 @@ The NetInstall workflow uses a shell script from Apple's System Image Utility to
 The script however is located in the SIUFoundation.framework  which can be found in these locations, depending on OS Version:
 
 
-10.7 - 10.10
+**10.7 - 10.10**
+
     .../System Image Utility.app/Contents/Frameworks/SIUFoundation.framework/Versions/A/XPCServices/com.apple.SIUAgent.xpc/Contents/Resources/createNetInstall.sh
-10.11
+
+**10.11**
     /System/Library/PrivateFrameworks/SIUFoundation.framework/Versions/A/XPCServices/com.apple.SIUAgent.xpc/Contents/Resources/createNetInstall.sh
