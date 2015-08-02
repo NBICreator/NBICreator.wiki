@@ -5,7 +5,7 @@ The DeployStudio workflow accepts the following sources:
 
 | Source                             | Description                     |
 |:-----------------------------------|:--------------------------------|
-| OS X System AND Recovery partition | Read below for more information |
+| OS X System **AND** Recovery partition | Read below for more information |
 
 Deploy Studio creates it's NetBoot set from an OS X installation, not an installer. It also uses some items from the installations recovery partition which makes a matching recovery partition a requirement. 
 
