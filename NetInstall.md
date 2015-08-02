@@ -18,10 +18,10 @@ The NetInstall workflow uses a shell script from Apple's System Image Utility to
 
 **10.7 - 10.9**
 
-    /System/Library/CoreServices/
+    /System/Library/CoreServices/System Image Utility.app
 **10.10**
 
-    /System/Library/CoreServices/Applications
+    /System/Library/CoreServices/Applications/System Image Utility.app
 
 The script however is located in the SIUFoundation.framework  which can be found in these locations, depending on OS Version:
 
