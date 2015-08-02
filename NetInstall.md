@@ -1,10 +1,10 @@
 ### Sources
 The NetInstall workflow accepts the following sources:
 
-| Source                          | Description                                                                 |
-|:--------------------------------|:----------------------------------------------------------------------------|
-| Install OS X "Version Name".app | OS X Installer application downloaded from the Mac App Store                |
-| InstallESD.dmg                  | Image file contained in OS X Installer or downloaded from internet recovery |
+| Source                     | Description                                                                 |
+|:---------------------------|:----------------------------------------------------------------------------|
+| Install OS X "Version".app | OS X Installer application from the Mac App Store                |
+| InstallESD.dmg             | Image file contained in OS X Installer or downloaded from internet recovery |
 
 ### Settings
 For general NetBoot Image settings, see: [General]
