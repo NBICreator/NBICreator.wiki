@@ -1,10 +1,12 @@
 ### Sources
 The NetInstall workflow accepts the following sources:
 
-| Source                | Description                                                                 |
-|:----------------------|:----------------------------------------------------------------------------|
-| Install OS X ... .app | OS X Installer application from the Mac App Store                |
-| InstallESD.dmg        | Image file contained in OS X Installer or downloaded from internet recovery |
+| Source                   | Description                                                  |
+|:-------------------------|:-------------------------------------------------------------|
+| Install OS X Version.app | OS X Installer application downloaded from the Mac App Store |
+| InstallESD.dmg           | Disk Image containing the OS X installer and source files*   |
+
+* This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link
 
 ### Settings
 For general NetBoot Image settings, see: [General]
@@ -25,4 +27,3 @@ The script however is located in the ".framework bundle which can be found in th
 /System/Library/CoreServices
 10.11
 /System/Library/CoreServices
-
