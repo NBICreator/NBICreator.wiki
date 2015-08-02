@@ -28,5 +28,4 @@ The script however is located in the SIUFoundation.framework  which can be found
 
     .../System Image Utility.app/Contents/Frameworks/SIUFoundation.framework/Versions/A/XPCServices/com.apple.SIUAgent.xpc/Contents/Resources/createNetInstall.sh
 
-**10.11**
-    /System/Library/PrivateFrameworks/SIUFoundation.framework/Versions/A/XPCServices/com.apple.SIUAgent.xpc/Contents/Resources/createNetInstall.sh
+**10.11**       /System/Library/PrivateFrameworks/SIUFoundation.framework/Versions/A/XPCServices/com.apple.SIUAgent.xpc/Contents/Resources/createNetInstall.sh
