@@ -17,15 +17,19 @@ The NetInstall workflow currently doesn't have any extra settings.
 The NetInstall workflow uses a shell script from Apple's System Image Utility to create a NetInstall NetBoot set. System Image Utility is installed on every Mac an can be found in these locations, depending on OS version:
 
 **10.7 - 10.9**
+
     /System/Library/CoreServices/
 **10.10**
+
     /System/Library/CoreServices/Applications
 
 The script however is located in the SIUFoundation.framework  which can be found in these locations, depending on OS Version:
 
 
 **10.7 - 10.10**
+
     .../System Image Utility.app/Contents/Frameworks/SIUFoundation.framework/Versions/A/XPCServices/com.apple.SIUAgent.xpc/Contents/Resources/createNetInstall.sh
 
 **10.11**
+
     /System/Library/PrivateFrameworks/SIUFoundation.framework/Versions/A/XPCServices/com.apple.SIUAgent.xpc/Contents/Resources/createNetInstall.sh
