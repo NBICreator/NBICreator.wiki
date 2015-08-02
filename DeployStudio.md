@@ -1,5 +1,3 @@
-DeployStudio
-
 ### Sources
 The DeployStudio workflow accepts the following sources:
 
