@@ -1,7 +1,6 @@
 ### Introduction
 * [[Getting Started]]
 * [[Terminology]]
-* [[NetInstall, NetBoot and NetRestore]]
 
 ### NetBoot sets
 * [[NetInstall]]
