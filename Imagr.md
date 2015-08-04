@@ -3,9 +3,9 @@ The Imagr workflow accepts the following sources:
 
 | Source                   | Description                                                |
 |:-------------------------|:-----------------------------------------------------------|
-| Install OS X Version.app | OS X Installer application from the Mac App Store          |
-| InstallESD.dmg           | Disk Image containing the OS X installer and source files* |
-| NetBoot Image.nbi        | Existing NetBoot Image that want to add Imagr.app         |
+| Install OS X Version.app | OS X Installer application from the Mac App Store           |
+| InstallESD.dmg           | Disk Image containing the OS X installer and source files*  |
+| NetBoot Image.nbi        | Existing NetBoot Image that want to add or update Imagr.app |
 
 * This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link
 
@@ -21,11 +21,11 @@ Imagr only require two settings to create a functional Imagr NetBoot set:
 
 Select what version of Imagr.app that should be included in the NetBoot set. 
 
-| Imagr Version  | Description             |
-|:---------------|:------------------------|
-|Latest Release  | Latest release will be downloaded from Imagr GitHub page |
-|Local Version   | A local copy of an Imagr application will be used |
-|`Version Number`| Selected version will be downloaded from Imagr GitHub page |
+| Imagr Version    | Description                                                |
+|:-----------------|:-----------------------------------------------------------|
+| Latest Release   | Latest release will be downloaded from Imagr GitHub page   |
+| Local Version    | A local copy of an Imagr application will be used          |
+| `Version Number` | Selected version will be downloaded from Imagr GitHub page |
 
 **Configuration URL**
 
