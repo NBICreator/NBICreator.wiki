@@ -32,6 +32,7 @@ Select what version of Imagr.app that should be included in the NetBoot set.
 This is the complete URL to the configuration plist hosted by your web server.
 
 Example:
+
     http://192.168.0.1/imagr_configuration.plist
 
 Read more about this on the Imagr wiki: [App Config](https://github.com/grahamgilbert/imagr/wiki/App-Config)
