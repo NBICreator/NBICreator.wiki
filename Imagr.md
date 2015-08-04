@@ -5,19 +5,16 @@ The Imagr workflow accepts the following sources:
 |:-------------------------|:-----------------------------------------------------------|
 | Install OS X Version.app | OS X Installer application from the Mac App Store          |
 | InstallESD.dmg           | Disk Image containing the OS X installer and source files* |
-| NetBoot Image.nbi        | Existing NetBoot Images that want to add Imagr.app         |
+| NetBoot Image.nbi        | Existing NetBoot Image that want to add Imagr.app         |
 
 * This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link
 
 ### Settings
 The following settings are available for Imagr NetBoot sets:
-#### General
-See this page for details about general settings: [[General]]
+* [[General]]
+* [[Options]]
+* **Imagr Settings**
 
-#### Options
-See this page for details about option settings: [[Options]]
-
-#### Imagr Settings
 Imagr only require two settings to create a functional Imagr NetBoot set:
 
 **Imagr Version**
