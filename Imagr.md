@@ -21,6 +21,7 @@ See this page for details about option settings: [[Options]]
 Imagr only require two settings to create a functional Imagr NetBoot set:
 
 **Imagr Version**
+
 Select what version of Imagr.app that should be included in the NetBoot set. 
 
 | Imagr Version  | Description             |
@@ -30,7 +31,8 @@ Select what version of Imagr.app that should be included in the NetBoot set.
 |`Version Number`| Selected version will be downloaded from Imagr GitHub page |
 
 **Configuration URL**
-This is the complete URL to the configuration plist hosted by your web server.
+
+This is the complete URL to the configuration plist hosted by your web server. This field sets the `serverurl` key in the Imagr.app Application preferences.
 
 Example:
 
