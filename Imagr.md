@@ -1,5 +1,13 @@
 ### Sources
+The Imagr workflow accepts the following sources:
 
+| Source                   | Description                                                |
+|:-------------------------|:-----------------------------------------------------------|
+| Install OS X Version.app | OS X Installer application from the Mac App Store          |
+| InstallESD.dmg           | Disk Image containing the OS X installer and source files* |
+| NetBoot Image.nbi        | Existing NetBoot Images that want to add Imagr.app         |
+
+* This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link
 
 #### Description
 Imagr is an application that runs in a NetInstall image to help restore disk images and install packages on a volume.
