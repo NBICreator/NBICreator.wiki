@@ -12,7 +12,7 @@ The Imagr workflow accepts the following sources:
 |:-------------------------|:--------------------------------------------------------------|
 | Install OS X Version.app | OS X Installer application from the Mac App Store             |
 | InstallESD.dmg           | Disk Image containing the OS X installer and source files*    |
-| NetInstall Image.nbi     | Existing NetInstall Image that want to add/update Imagr.app   |
+| NetInstall Image.nbi     | Existing NetInstall Image                                     |
 
 * This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link to article about extracting InstallESD from internet recovery
 
