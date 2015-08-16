@@ -27,18 +27,33 @@ This is a list of all available settings and their use:
 | `Settings` | Dictionary | Dict that holds all NetBoot Image settings |
 
 ## Settings
-| Key                 | Type       | Description                                   |
-|:--------------------|:-----------|:----------------------------------------------|
-| `ARDLogin`          | String     |         |
-| `ARDPassword`          | String     |         |
-| `Default`           | Boolean    | Sets the key '' in NBImageInfo to true        |
-| `Description`       | String     | Sets the key '' in NBImageInfo to description |
-| `DestinationFolder` | String     | Folder where the finished NBI will be saved   |
+| Key                     | Type    | Description                                   |
+|:------------------------|:--------|:----------------------------------------------|
+| `ARDLogin`              | String  |         |
+| `ARDPassword`           | String  |         |
+| `Certificates`          | Array   |         |
+| `Default`               | Boolean | Sets the key '' in NBImageInfo to true        |
+| `Description`           | String  | Sets the key '' in NBImageInfo to description |
+| `DestinationFolder`     | String  | Folder where the finished NBI will be saved   |
+| `DisableWiFi`           | Boolean |         |
+| `DisplaySleep`          | Boolean |         |
+| `DisplaySleepMinutes`   | String  |         |
+| `Enabled`               | Boolean |         |
+| `Icon`                  | String  |         |
+| `IncludeSystemUIServer` | String  |         |
+| `Index`                 | String  |         |
+| `IsNBI`                 | Boolean |         |
+| `KeyboardLayoutName`    | String  |         |
+| `Language`              | String  |         |
+| `Name`                  | String  |         |
+| `NetworkTimeServer`     | String  |         |
+| `Packages`              | Array   |         |
+| `Protocol`              | String  |         |
 
 ## DeployStudio
 | Key        | Type       | Description                                |
 |:-----------|:-----------|:-------------------------------------------|
-| `Name`     | String     | Name visible in the pop up menu            |
+| `CustomBackgroundImage`     | String     | Name visible in the pop up menu            |
 
 
 ## Imagr
@@ -49,3 +64,4 @@ This is a list of all available settings and their use:
 | `ImagrReportingURL`     | String   |               |
 | `ImagrUseLocalVersion`  | Boolean  |               |
 | `ImagrVersion`          | String   |               |
+| `NBICreationTool`       | String   |               |
