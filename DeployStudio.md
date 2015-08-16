@@ -14,4 +14,4 @@ The recommended source is an unbooted OS X Disk Image created with [AutoDMG](htt
 ### Settings
 For general NetInstall image settings, see: [General]
 
-The NetInstall workflow currently doesn't have any extra settings.
+...
