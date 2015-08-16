@@ -23,12 +23,14 @@ This is a list of all available settings and their use:
 |:-----------|:-----------|:-------------------------------------------|
 | `Name`     | String     | Name visible in the pop up menu            |
 | `Type`     | String     | What workflow this template configures     |
-| `Version`  | String     | Template Version                           |
+| `Version`  | String     | Template format version                    |
 | `Settings` | Dictionary | Dict that holds all NetBoot Image settings |
 
 ## Settings
 | Key                 | Type       | Description                                   |
 |:--------------------|:-----------|:----------------------------------------------|
+| `ARDLogin`          | String     |         |
+| `ARDPassword`          | String     |         |
 | `Default`           | Boolean    | Sets the key '' in NBImageInfo to true        |
 | `Description`       | String     | Sets the key '' in NBImageInfo to description |
 | `DestinationFolder` | String     | Folder where the finished NBI will be saved   |
@@ -40,6 +42,10 @@ This is a list of all available settings and their use:
 
 
 ## Imagr
-| Key                              | Type    | Description |
-|:---------------------------------|:--------|:--------------|
-| `ImagrIncludePreReleaseVersions` | Boolean | Decides if the Imagr version selection should include pre-release version         |
+| Key                     | Type     | Description   |
+|:------------------------|:---------|:--------------|
+| `ImagrConfigurationURL` | String   |               |
+| `ImagrLocalVersionPath` | String   |               |
+| `ImagrReportingURL`     | String   |               |
+| `ImagrUseLocalVersion`  | Boolean  |               |
+| `ImagrVersion`          | String   |               |
