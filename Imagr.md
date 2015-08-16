@@ -52,4 +52,4 @@ Example:
 
     http://192.168.0.1/reporting
 
-Read more about this on the Imagr wiki: [App Config](https://github.com/grahamgilbert/imagr/wiki/Reporting)
+Read more about this on the Imagr wiki: [Reporting](https://github.com/grahamgilbert/imagr/wiki/Reporting)
