@@ -10,6 +10,10 @@ This feature is still experimental and not fully tested, just implemented for fu
 
 Currently only accepts DER encoded certificates.
 
+Converting PEM encoded certificates to DER:
+
+    openssl x509 -outform der -in certificate.pem -out certificate.der
+
 ### Packages
 Here you can add any installer packages you want to install to the system in you NetBoot Image.
 
