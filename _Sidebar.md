@@ -11,6 +11,9 @@
 * [[General]]
 * [[Options]]
 * [[Extra]]
+* [[Runtime]]
+* [[Authentication]]
+* [[Options (DeployStudio)]]
 * [[Imagr Settings]]
 
 ### Templates
