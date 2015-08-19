@@ -43,7 +43,8 @@ This variable allow you to configure it's formatting in the application preferen
 NBICreator uses `NSDateFormatter`'s `-setDateFormat:` method to format the date.  
 The method uses the format patterns from the [Unicode Technical Standard #35](http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_Patterns).  
   
-### Date Format Examples:
+*Date Format Examples:*
+
 All examples display their values for the date: February 28, 2015
 
 | Format string | Example Value |
