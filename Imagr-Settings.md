@@ -40,9 +40,9 @@ Read more about this on the Imagr wiki: [Reporting](https://github.com/grahamgil
 
 This setting let you include a background image when using the Imagr application. 
 
-If you only enable the checkbox and don't add a custom image it will use the default desktop for the source you're building from. It's the file that the symbolic link here points to on the source:
+If you only enable the checkbox and don't add a custom image it will use the default desktop for the source you're building from. It's whatever file the DefaultDesktop.jpg symbolic link points to on your current source:
 
-    /System/Library/CoreServices/DefaultDesktop.jpg
+    /System/Library/CoreServices/DefaultDesktop.jpg -> /Library/Desktop Pictures/...
 
 You can also drag your own custom image on the image view to have it be the background image.
 
