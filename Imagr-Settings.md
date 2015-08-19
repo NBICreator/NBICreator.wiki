@@ -1,4 +1,9 @@
+## Required Settings
 Imagr require two settings to create a functional Imagr NetBoot set:
+
+
+
+## Settings
 
 **Imagr Version**
 
