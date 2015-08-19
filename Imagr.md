@@ -20,4 +20,5 @@ The Imagr workflow accepts the following sources:
 The following settings are available for Imagr NetBoot sets:
 * [[General]]
 * [[Options]]
+* [[Extra]]
 * [[Imagr Settings]]
