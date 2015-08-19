@@ -20,7 +20,7 @@ This is a list of all available settings and their use:
 | `Name`     | String     | Name visible in the pop up menu            |
 | `Type`     | String     | What workflow this template configures     |
 | `Version`  | String     | Template format version                    |
-| `Settings` | Dictionary | Dict that holds all NetBoot Image settings |
+| `Settings` | Dictionary | Dict that holds all NetInstall image settings |
 
 ## Settings
 | Key                     | Type    | Description                                   |
