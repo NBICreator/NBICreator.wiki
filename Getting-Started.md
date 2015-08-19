@@ -35,7 +35,7 @@ When you have configured your NetBoot image as you like it, you should save your
 From the Saved Templates menu select "Save As..." and select an appropriate name for your template.
 
 ## Building and Progress
-Click the `Build` button at the bottom of the application.
+Click the `Build` button at the bottom of the application to create the NetInstall image.
 
 If all settings are verified you will get a see a progress window describing the current step in the build process and an overall progress bar.
 
