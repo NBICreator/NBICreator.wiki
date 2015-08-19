@@ -23,4 +23,4 @@ The following settings are available for DeployStudio NetInstall images:
 * [[General]]
 * [[Runtime]]
 * [[Authentication]]
-* [[Options (Deploy Studio)]]
+* [[Options (DeployStudio)]]
