@@ -2,7 +2,7 @@
 * [[Getting Started]]
 * [[Terminology]]
 
-### NetBoot sets
+### NetInstall images
 * [[NetInstall]]
 * [[DeployStudio]]
 * [[Imagr]]
