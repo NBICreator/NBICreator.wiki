@@ -9,9 +9,8 @@ The NetInstall workflow accepts the following sources:
 * This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link to article about extracting internet recovery InstallESD
 
 ### Settings
-For general NetInstall image settings, see: [General]
-
-The NetInstall workflow currently doesn't have any extra settings.
+The following settings are available for NetInstall images:
+* [[General]]
 
 ### Requirements
 The NetInstall workflow uses a shell script from Apple's System Image Utility to create a NetInstall image. System Image Utility is installed on every Mac and can be found in these locations, depending on OS version:
@@ -23,7 +22,7 @@ The NetInstall workflow uses a shell script from Apple's System Image Utility to
 
     /System/Library/CoreServices/Applications/System Image Utility.app
 
-The script however is located in the SIUFoundation.framework  which can be found in these locations, depending on OS Version:
+The script however is located in the SIUFoundation.framework  which can be found in these locations, depending on OS version:
 
 
 **10.7 - 10.10**
