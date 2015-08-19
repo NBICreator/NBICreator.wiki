@@ -17,6 +17,6 @@ Converting PEM encoded certificates to DER:
 ### Packages
 Here you can add any installer packages you want to install to the system in your NetBoot image.
 
-Depending on how the NetBoot Image is structured, the system image may be included in a wrapper image and mounted on boot. These packages will always install to the system image, not the wrapper.
+Depending on how the NBI file is structured, the system image may be included in a wrapper image and mounted on boot. These packages will always install to the system image, not the wrapper.
 
 Since this is installing directly to an image, the package NEEDS to be suitable for that kind of installation. Refer to this guide on the [AutoDMG] (https://github.com/MagerValp/AutoDMG) wiki to determine if the package you want to include will work: [Packages Suitable for Deployment] (https://github.com/MagerValp/AutoDMG/wiki/Packages-Suitable-for-Deployment)
