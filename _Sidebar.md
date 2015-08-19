@@ -10,6 +10,8 @@
 ### Settings
 * [[General]]
 * [[Options]]
+* [[Extra]]
+* [[Imagr Settings]]
 
 ### Templates
 * [[Templates]]
