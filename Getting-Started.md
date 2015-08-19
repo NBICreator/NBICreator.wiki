@@ -5,10 +5,10 @@ First you need to select which type of NetBoot image you want to create.
 * [[DeployStudio]]
 * [[Imagr]]
 
-For this example we will use the NetInstall type which is the same as creating a NetInstall image using Apple's System Image Utility.
+For this example we will use the [[NetInstall]] type which is the same as creating a NetInstall image using Apple's System Image Utility.
 
 ## Select Source
-Depending och which NBI type you choose, different source options are available. 
+Depending och which NetInstall image type you choose, different source options become available. 
 
 To create a NetInstall image you need an OS X Installer from the Mac App Store, or an InstallESD.dmg image from a recovery partition for example.
 
