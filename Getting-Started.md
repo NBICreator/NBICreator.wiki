@@ -1,5 +1,5 @@
 ## Choose NBI Type
-First you need to select which type of NetBoot Image you want to create.
+First you need to select which type of NetBoot image you want to create.
 
 * [[NetInstall]]
 * [[DeployStudio]]
