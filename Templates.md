@@ -5,7 +5,7 @@ NBICreator registers the .nbic file extension with your system to enable easy im
 
 ## Template Location
 Templates are stored in the current users' Application Support directory
-> ~/Library/Application Support/NBICreator/Templates
+    ~/Library/Application Support/NBICreator/Templates
 
 Each workflow has their own sub-folder in which NBICreator will search for templates to populate the template pop up menu in the application.
 
