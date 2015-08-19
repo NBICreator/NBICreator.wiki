@@ -1,3 +1,8 @@
+### Description
+NetInstall is Apple's name for a disk image served from a NetBoot server used for NetBooting a computer and installing the OS using the OS X installer application, the same application you download from the AppStore.
+
+To read more, visit Apple's page on System Imaging: [System Imaging](https://www.apple.com/support/osxserver/systemimaging/)
+
 ### Sources
 The NetInstall workflow accepts the following sources:
 
