@@ -9,10 +9,6 @@ Templates are stored in the current users' Application Support directory
 
 Each workflow has their own sub-folder in which NBICreator will search for templates to populate the template pop up menu in the application.
 
-## Export Template
-
-# Import Template
-
 ## Template File Format
 The template file is a standard property list file but with a different file extension. Many settings are shared for all workflows but there are also some settings that are unique to each workflow. Those settings are always prefixed with the workflow name.
 
@@ -51,9 +47,9 @@ This is a list of all available settings and their use:
 | `Protocol`              | String  |         |
 
 ## DeployStudio
-| Key        | Type       | Description                                |
-|:-----------|:-----------|:-------------------------------------------|
-| `CustomBackgroundImage`     | String     |  |
+| Key                     | Type       | Description                                |
+|:------------------------|:-----------|:-------------------------------------------|
+| `CustomBackgroundImage` | String     |  |
 
 
 ## Imagr
