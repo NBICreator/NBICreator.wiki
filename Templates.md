@@ -36,7 +36,7 @@ This is a list of all available settings and their use:
 | `DisplaySleepMinutes`   | String  |         |
 | `Enabled`               | Boolean |         |
 | `Icon`                  | String  |         |
-| `IncludeSystemUIServer` | String  |         |
+| `IncludeSystemUIServer` | Boolean |         |
 | `Index`                 | String  |         |
 | `IsNBI`                 | Boolean |         |
 | `KeyboardLayoutName`    | String  |         |
