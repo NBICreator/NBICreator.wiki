@@ -17,7 +17,7 @@ The Imagr workflow accepts the following sources:
 * This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link to article about extracting InstallESD from internet recovery
 
 ### Settings
-The following settings are available for Imagr NetBoot sets:
+The following settings are available for Imagr NetInstall images:
 * [[General]]
 * [[Options]]
 * [[Extra]]
