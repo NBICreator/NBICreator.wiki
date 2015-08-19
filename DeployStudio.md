@@ -12,7 +12,7 @@ You can use any source media containing a OS X system that also contains a match
 The recommended source is an unbooted OS X Disk Image created with [AutoDMG](https://github.com/MagerValp/AutoDMG) from an OS X installer application. It contains both the system and recovery partition.
 
 ### Settings
-The following settings are available for Imagr NetBoot sets:
+The following settings are available for DeployStudio NetInstall images:
 * [[General]]
 * [[Runtime]]
 * [[Authentication]]
