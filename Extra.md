@@ -15,7 +15,7 @@ Converting PEM encoded certificates to DER:
     openssl x509 -outform der -in certificate.pem -out certificate.der
 
 ### Packages
-Here you can add any installer packages you want to install to the system in you NetBoot Image.
+Here you can add any installer packages you want to install to the system in your NetBoot image.
 
 Depending on how the NetBoot Image is structured, the system image may be included in a wrapper image and mounted on boot. These packages will always install to the system image, not the wrapper.
 
