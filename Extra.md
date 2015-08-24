@@ -8,11 +8,7 @@ Here you can add any certificate you want to import in the System.keychain on yo
 
 This feature is still experimental and not fully tested, just implemented for further testing, so anything you discover while using it, please open a issue here on GitHub so I can resolve it.
 
-Currently only accepts DER encoded certificates.
-
-Converting PEM encoded certificates to DER:
-
-    openssl x509 -outform der -in certificate.pem -out certificate.der
+Import currently supports PEM and DER encoded certificates.
 
 ### Packages
 Here you can add any installer packages you want to install to the system in your NetBoot image.
