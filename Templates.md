@@ -3,8 +3,8 @@ Templates are used to save your configured settings for future access in the tem
 ## Template File Extensions
 NBICreator registers two different file extension with your system to enable easy import and use through double click.
 
-`nbictemplate`
-`nibcbundle`
+* nbictemplate
+* nibcbundle
 
 ### nbictemplate
 This file contains all the settings you have configured in the GUI. It is just a normal property list file with a special extension to denote that it conforms to what the application expects.
