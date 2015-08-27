@@ -15,4 +15,4 @@ Add any installer packages you want to install on your NetInstall image.
 
 Depending on how the NBI file is structured, the system image may be included in a wrapper image. These packages will always install to the system image, not the wrapper.
 
-Since this is installing directly to an image, the package NEED to be suitable for that kind of installation. Refer to this guide on the [AutoDMG] (https://github.com/MagerValp/AutoDMG) wiki to determine if the package you want to include will work: [Packages Suitable for Deployment] (https://github.com/MagerValp/AutoDMG/wiki/Packages-Suitable-for-Deployment)
+The package NEED to be suitable for installation directly on a disk image. Refer to this guide on the [AutoDMG] (https://github.com/MagerValp/AutoDMG) wiki to determine if the package you want to include will work: [Packages Suitable for Deployment] (https://github.com/MagerValp/AutoDMG/wiki/Packages-Suitable-for-Deployment)
