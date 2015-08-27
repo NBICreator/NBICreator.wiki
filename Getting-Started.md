@@ -1,4 +1,4 @@
-## Choose NBI Type
+## Choose Workflow
 First you need to select which type of NetBoot image you want to create.
 
 * [[NetInstall]]
