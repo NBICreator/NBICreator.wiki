@@ -38,7 +38,7 @@ Read more about this on the Imagr wiki: [Reporting](https://github.com/grahamgil
 
 ### Background Image
 
-This setting let you include a background image when using the Imagr application. 
+This setting lets you include a background image when using the Imagr application. 
 
 ![Image with background image.](https://raw.github.com/NBICreator/NBICreator/master/GitHub%20Resources/ImagrBackground.png)
 
