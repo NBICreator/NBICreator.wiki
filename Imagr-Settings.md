@@ -10,11 +10,11 @@ The Imagr workflow require these settings to create a functional NetInstall imag
 
 Select the version of Imagr.app to be included in the NetInstall image. 
 
-| Imagr Version    | Description                                                |
-|:-----------------|:-----------------------------------------------------------|
-| Latest Release   | Latest release will be downloaded from Imagr GitHub page   |
-| Local Version    | A local copy of an Imagr application will be used          |
-| `Version Number` | Selected version will be downloaded from Imagr GitHub page |
+| Imagr Version  | Description                                                |
+|:---------------|:-----------------------------------------------------------|
+| Latest Release | Latest release will be downloaded from Imagr GitHub page   |
+| Local Version  | A local copy of an Imagr application will be used          |
+| Version Number | Selected version will be downloaded from Imagr GitHub page |
 
 ### Configuration URL
 
