@@ -1,5 +1,5 @@
 ## Required Settings
-Imagr require these settings to create a functional Imagr NetInstall image:
+The Imagr workflow require these settings to create a functional NetInstall image:
 
 * [Imagr Version](https://github.com/NBICreator/NBICreator/wiki/Imagr-Settings#imagr-version)
 * [Configuration URL](https://github.com/NBICreator/NBICreator/wiki/Imagr-Settings#configuration-url)
