@@ -8,9 +8,9 @@ First you need to select which type of NetBoot image you want to create.
 For this example we will use the [[NetInstall]] type which is the same as creating a NetInstall image using Apple's System Image Utility.
 
 ## Select Source
-Depending och which NetInstall image type you choose, different source options become available. 
+Depending och which workflow you choose, different source options become available. 
 
-To create a NetInstall image you need an OS X Installer from the Mac App Store, or an InstallESD.dmg image from a recovery partition for example.
+To create a NetInstall image, you need an OS X Installer from the Mac App Store or an InstallESD.dmg image from a recovery partition for example.
 
 If you have an OS X Installer downloaded on your computer, you can select it from the pop-up menu or drag and drop it onto the source field.
 
@@ -27,7 +27,7 @@ You can click the question mark to the left below the `Name` text field to see a
 
 NetInstall only have one settings tab, [[General]]. 
 
-If you want to know more about a settings click on the settings tab name in the left menu to get a detailed explanation of each setting in that tab.
+If you want to know more about a particular setting, click on the settings tab name in the right menu here on the wiki to get a detailed explanation of each setting in that tab.
 
 ## Save a Template
 When you have configured your NetBoot image as you like it, you should save your settings in a template to be able to reuse them in the future without having to remember all settings and type them in again.
