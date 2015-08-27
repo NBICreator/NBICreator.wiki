@@ -11,7 +11,7 @@ This feature is still experimental and not fully tested, just implemented for fu
 Import currently supports PEM and DER encoded certificates.
 
 ### Packages
-Add any installer packages you want to install to the system in your NetInstall image.
+Add any installer packages you want to install on your NetInstall image.
 
 Depending on how the NBI file is structured, the system image may be included in a wrapper image. These packages will always install to the system image, not the wrapper.
 
