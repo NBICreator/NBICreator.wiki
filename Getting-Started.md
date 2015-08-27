@@ -30,13 +30,13 @@ NetInstall only have one settings tab, [[General]].
 If you want to know more about a particular setting, click on the settings tab name in the right menu here on the wiki to get a detailed explanation of each setting in that tab.
 
 ## Save a Template
-When you have configured your NetBoot image as you like it, you should save your settings in a template to be able to reuse them in the future without having to remember all settings and type them in again.
+When you have configured your NetInstall image the way you want it, you should save your settings in a template to be able to reuse them in the future without having to remember all settings and type them in again.
 
 From the Saved Templates menu select "Save As..." and select an appropriate name for your template.
 
 ## Build
-Click the `Build` button at the bottom of the application to create the NetInstall image.
+Click the `Build` button at the bottom of the application to create your NetInstall image.
 
-If all settings are verified you will get a see a progress window describing the current step in the build process and an overall progress bar.
+If all settings are verified you, a progress window will appear that describes the current step in the build process and an overall progress bar.
 
-When the workflow has finished you can show your finished NBI by clicking the `Show In Finder`button and copy it to your NetBoot server for testing.
+When the workflow has finished you can show your finished NBI by clicking the `Show In Finder` button and copy it to your NetBoot server for testing.
