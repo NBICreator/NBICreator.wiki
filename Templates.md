@@ -1,7 +1,21 @@
 Templates are used to save your configured settings for future access in the template pop up menu. This enables you to have multiple configurations saved and removes the need to write down or remember your configuration.
 
-## Template File Extension
-NBICreator registers the .nbic file extension with your system to enable easy importing of templates.
+## Template File Extensions
+NBICreator registers two different file extension with your system to enable easy import and use through double click.
+
+`nbictemplate`
+`nibcbundle`
+
+### nbictemplate
+This file contains all the settings you have configured in the GUI. It is just a normal property list file with a special extension to denote that it conforms to what the application expects.
+
+### nbicbundle
+This file is a bundle which appears as a single file in the Finder, but actually is a folder that contains your nbictemplate-file and also any additional resources you have used in your settings.
+
+These are currently stored in a nbicbundle:
+
+    Installer Packages
+    Custom Background Images
 
 ## Template Location
 Templates are stored in the current users' Application Support directory
@@ -10,10 +24,10 @@ Templates are stored in the current users' Application Support directory
 
 Each workflow has their own sub-folder in which NBICreator will search for templates to populate the template pop up menu in the application.
 
-## Template File Format
+## Template Keys
 The template file is a standard property list file but with a different file extension. Many settings are shared for all workflows but there are also some settings that are unique to each workflow. Those settings are always prefixed with the workflow name.
 
-This is a list of all available settings and their use:
+This is a list of all available settings keys and their use:
 
 ## General
 | Key        | Type       | Description                                |
