@@ -7,7 +7,7 @@ NBICreator registers two different file extension with your system to enable eas
 * .nbicbundle
 
 #### nbictemplate
-This file contains all the settings you have configured in the GUI. It is just a normal property list file with a special extension to denote that it conforms to what the application expects.
+This file contains all the settings you have configured in the GUI. It is just a normal property list file with a special extension to denote that it's content conforms to what the application expects.
 
 #### nbicbundle
 This file is a bundle which appears as a single file in the Finder, but actually is a folder that contains your nbictemplate-file and also any additional resources you have used in your settings.
