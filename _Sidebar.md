@@ -20,6 +20,9 @@
 * [[Templates]]
 * [[Variables]]
 
-## Related Software
+### Related Software
 * [[NetBoot set creation tools]]
 * [[NetBoot Servers]]
+
+### Troubleshooting
+* [[FAQ]]
