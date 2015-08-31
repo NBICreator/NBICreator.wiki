@@ -3,7 +3,7 @@ Imagr is an application that runs in a NetInstall image to help restore disk ima
 
 To read more, visit the project page on GitHub: [Imagr](https://github.com/grahamgilbert/imagr)
 
-**Note**: The Imagr NetInstall image will not work by itself, it requires a web server to serve it's content. NBICreator will only help to create a complete NetInstall image with the Imagr application and all required dependencies included. The web server will have to be set up separately.
+**Note**: The Imagr NetInstall image will not work by itself, it requires a web server to host it's content. NBICreator will only help to create a complete NetInstall image with the Imagr application and all required dependencies included. The web server will have to be set up separately.
 
 ### Sources
 The Imagr workflow accepts the following sources:
