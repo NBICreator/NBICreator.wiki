@@ -23,7 +23,7 @@
 * [[Variables]]
 
 ### Related Software
-* [[NetBoot set creation tools]]
+* [[NetInstall and NetBoot tools]]
 * [[NetBoot Servers]]
 
 ### Troubleshooting
