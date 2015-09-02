@@ -1,4 +1,4 @@
-## Helper won't install when i click install/upgrade.
+## Helper won't install when I click install/upgrade.
 If the install/upgrade helper button doesn't go away after you klicked and authenticated, there could be a problem with the code signing caching of this helper within your system. Normally a reboot will fix this as the kernel clears the currently cached code signing information from memory.
 
 Example log messages from `system.log`:
