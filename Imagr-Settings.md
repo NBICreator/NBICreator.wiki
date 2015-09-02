@@ -40,7 +40,7 @@ Read more about this on the Imagr wiki: [Reporting](https://github.com/grahamgil
 
 This setting lets you include a background image when using the Imagr application. 
 
-![Image with background image.](https://raw.github.com/NBICreator/NBICreator/master/GitHub%20Resources/ImagrBackground.png)
+![Image with background image.](https://raw.githubusercontent.com/NBICreator/NBICreatorResources/master/Screenshots/NBIImagrScreenshot_Background.png)
 
 If you only enable the checkbox and don't add a custom image it will use the default desktop for the source you're building from. It's whatever file the DefaultDesktop.jpg symbolic link points to on your current source:
 
