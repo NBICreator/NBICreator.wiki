@@ -13,6 +13,8 @@
 * [[General]]
 * [[Options]]
 * [[Extra]]
+* [[Advanced]]
+* [[Debug]]
 * [[Runtime]]
 * [[Authentication]]
 * [[Options (DeployStudio)]]
