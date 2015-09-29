@@ -8,6 +8,7 @@
 * [[NetInstall]]
 * [[DeployStudio]]
 * [[Imagr]]
+* [[Casper Imaging]]
 
 ### Settings
 * [[General]]
