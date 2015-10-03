@@ -23,7 +23,7 @@ The NetInstall workflow uses a shell script from Apple's System Image Utility to
 **10.7 - 10.9**
 
     /System/Library/CoreServices/System Image Utility.app
-**10.10**
+**10.10 - 10.11**
 
     /System/Library/CoreServices/Applications/System Image Utility.app
 
