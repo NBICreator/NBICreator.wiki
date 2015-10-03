@@ -4,7 +4,7 @@ Currently in beta, all features are not completely developed, so if a problem oc
 A good remedy is to try and empty the NBICreator Cache folder. Open Preferences from within the Application and press *Clear Cache* to clear the cache and start clean.
 
 ## Helper won't install when I click install/upgrade.
-If the install/upgrade helper button doesn't go away after you klicked and authenticated, there could be a problem with the code signing caching of this helper within your system. Normally a reboot will fix this as the kernel clears the currently cached code signing information from memory.
+If the install/upgrade helper button doesn't go away after you clicked and authenticated, there could be a problem with the code signing cache of the helper within your system. Normally a reboot will fix this as the kernel clears the currently cached code signing information from memory.
 
 Example log messages from `system.log`:
 
