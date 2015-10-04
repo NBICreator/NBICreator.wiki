@@ -32,11 +32,7 @@ There are two options available:
 * HTTP
 
 ### Localization
-Localization is broken up into three different popup menus, to give the same localization support as the OS.
-
-* Language
-* Time Zone
-* Keyboard Layout
+Localization is broken up into the following three popup menus:
 
 ##### Language
 This setting will set the preferred language for the NetBoot image. Depending on the localization support of the NetInstall tool you will use, this may or may not be supported.
