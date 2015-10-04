@@ -25,7 +25,11 @@ From the [bootpd(8)](https://developer.apple.com/library/mac/documentation/Darwi
 This field support the use of the [Index-Variables](https://github.com/NBICreator/NBICreator/wiki/Variables#index).
 
 ### Protocol
-ToDo
+The **Protocol** popup button will set the _Type_ key in the **NBImageInfo.plist** file. This key is read by the NetBoot server to determine what mechanism it should use to deliver the image to the client.
+
+There are two options available:
+* NFS
+* HTTP
 
 ### Localization
 ToDo
