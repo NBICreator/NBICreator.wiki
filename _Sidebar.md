@@ -11,7 +11,7 @@
 * [[Casper Imaging]]
 
 ### Settings
-* [[General]]
+* [General] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
 * [[Options]]
 * [[Extra]]
 * [[Advanced]]
