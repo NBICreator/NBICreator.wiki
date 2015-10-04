@@ -32,13 +32,28 @@ There are two options available:
 * HTTP
 
 ### Localization
-ToDo
+Localization is broken up into three different popup menus, to give the same localization support as the OS.
+
+* Language
+* Time Zone
+* Keyboard Layout
+
+##### Language
+This setting will set the preferred language for the NetBoot image. Depending on the localization support of the NetInstall tool you will use, this may or may not be supported.
+
+If you include SystemUIServer, then the language setting will determine what language it's menus are displayed in.
+
+##### Time Zone
+This setting only really matters if you also include SystemUIServer, because then this will set the status bar clock to display the time in the selected time zone.
+
+##### Keyboard Layout
+This will select the keyboard layout for the NetBoot image. If you also include SystemUIServer, you can easily change the current Keyboard Layout using the Keyboard Layout Menu Extra.
 
 ### Availability
 ToDo
 
 ### Description
-The **Description** field will set the _Description_ key in the **NBImageInfo.plist** file. This key is only used by the NetBoot server to show a description of the NetBoot image in the interface of the NetBoot service.
+The **Description** field will set the _Description_ key in the **NBImageInfo.plist** file. This key is only used by the NetBoot server to show a description of the NetBoot image in the service interface.
 
 ### Destination
-ToDo
+This is the file path where the completed NetBoot image will be saved.
