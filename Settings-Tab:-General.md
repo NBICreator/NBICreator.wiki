@@ -35,7 +35,7 @@ There are two options available:
 Localization is broken up into the following three popup menus:
 
 ##### Language
-This setting will set the preferred language for the NetBoot image. Depending on the localization support of the NetInstall tool you will use, this may or may not be supported.
+This setting will set the preferred language for the NetBoot image. Depending on the localization support of the NetInstall tool you will use, your choice may not be supported.
 
 If you include SystemUIServer, then the language setting will determine what language it's menus are displayed in.
 
@@ -46,7 +46,12 @@ If you include SystemUIServer, this will set the status bar clock to display the
 This will select the keyboard layout for the NetBoot image. If you also include SystemUIServer, you can easily change the current Keyboard Layout using the Keyboard Layout Menu Extra.
 
 ### Availability
-ToDo
+Availability are two checkboxes that determine how the NetBoot server should handle the NetBoot image.
+
+###### Enabled
+
+
+###### Default
 
 ### Description
 The **Description** field will set the _Description_ key in the **NBImageInfo.plist** file. This key is only used by the NetBoot server to show a description of the NetBoot image in the service interface.
