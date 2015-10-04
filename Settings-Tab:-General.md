@@ -8,16 +8,21 @@ Every workflow require the following settings to create a functional NetInstall 
 ## Settings
 
 ### Name
-The Name field will be used in two places.
+The **Name** field will set the file name of the resulting NBI, with _.nbi_ added as file extension.
 
-First, the resulting .nbi-file will be named using this name, with _.nbi_ added as a file extension.
-
-Secondly, this is the Name that will be added to the _Name_ field in the NBImageInfo.plist file, and subsequently will be seen in the Startup Disk preference pane or the boot selecotr when bootung while holing down the Alt-key.
+The name entered will also set the _Name_ key in the **NBImageInfo.plist** file. This key is read by the NetBoot Server to display the name of the NetBoot image to the client. Therefore this name will be seen in the Startup Disk preference pane, or in the Startup Manager when booted while holding down the Option key. 
 
 This field support the use of [Variables](https://github.com/NBICreator/NBICreator/wiki/Variables).
 
 ### Index
-ToDo
+The **Index** field will set the _Index_ key in the **NBImageInfo.plist** file. This key is read by the NetBoot server to differentiate between NetBoot images. There are two ranges in which the index tells the server if it's a NetBoot image that is shared between multiple servers for load balancing, or if it's a NetBoot image local to this server.
+
+From the [bootpd(8)](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man8/bootpd.8.html) man page:
+
+    1 ..... 4095   Image is local to this server.
+    4096 .. 65535  Image is global and may appear on multiple servers, used for load-balancing.
+
+This field support the use of the [Index-Variables](https://github.com/NBICreator/NBICreator/wiki/Variables#index).
 
 ### Protocol
 ToDo
