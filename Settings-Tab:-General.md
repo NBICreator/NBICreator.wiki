@@ -40,7 +40,7 @@ This setting will set the preferred language for the NetBoot image. Depending on
 If you include SystemUIServer, then the language setting will determine what language it's menus are displayed in.
 
 ##### Time Zone
-This setting only really matters if you also include SystemUIServer, because then this will set the status bar clock to display the time in the selected time zone.
+If you include SystemUIServer, this will set the status bar clock to display the time in the selected time zone.
 
 ##### Keyboard Layout
 This will select the keyboard layout for the NetBoot image. If you also include SystemUIServer, you can easily change the current Keyboard Layout using the Keyboard Layout Menu Extra.
