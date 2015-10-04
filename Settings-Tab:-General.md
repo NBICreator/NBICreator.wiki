@@ -38,7 +38,7 @@ ToDo
 ToDo
 
 ### Description
-The **Description** field will set the _ Description_ key in the **NBImageInfo.plist** file. This field is only used by the NetBoot server to show a description of the NetBoot image in the interface of the NetBoot service.
+The **Description** field will set the _Description_ key in the **NBImageInfo.plist** file. This field is only used by the NetBoot server to show a description of the NetBoot image in the interface of the NetBoot service.
 
 ### Destination
 ToDo
