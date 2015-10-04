@@ -52,7 +52,7 @@ Availability are two checkboxes that determine how the NetBoot server should han
 This setting will normally always be set to on, as it tells the NetBoot server wether this image should be available to clients to boot from.
 
 ##### Default
-This setting is a little special as you normally select which NetBoot image is the default one from your NetBoot server. But this will let you set this as a default NetBoot server, however if you already have another default NetBoot image, both will be set to default and that may not be what you expect.
+This setting is a little special as you normally select which NetBoot image is the default from your NetBoot server. This checkbox let you enable your current image as a default NetBoot image, however if you already have another default NetBoot image, both will be set to default and that may not be what you expect.
 
 ### Description
 The **Description** field will set the _Description_ key in the **NBImageInfo.plist** file. This key is only used by the NetBoot server to show a description of the NetBoot image in the service interface.
