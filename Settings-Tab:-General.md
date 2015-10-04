@@ -38,7 +38,7 @@ ToDo
 ToDo
 
 ### Description
-ToDo
+The ** Description** field will set the _ Description_ key in the **NBImageInfo.plist** file.
 
 ### Destination
 ToDo
