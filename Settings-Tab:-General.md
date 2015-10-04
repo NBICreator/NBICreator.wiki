@@ -57,5 +57,7 @@ This setting is a little special as you normally select which NetBoot image is t
 ### Description
 The **Description** field will set the _Description_ key in the **NBImageInfo.plist** file. This key is only used by the NetBoot server to show a description of the NetBoot image in the service interface.
 
+This field support the use of [Variables](https://github.com/NBICreator/NBICreator/wiki/Variables).
+
 ### Destination
 This is the file path where the completed NetBoot image will be saved.
