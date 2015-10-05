@@ -4,14 +4,14 @@ There are no required settings in the tab Options.
 ## Settings
 
 ### Disable WiFi
-This checkbox disables the WiFi Kernel Extensions from the NetBoot image which result in WiFi being disabled.
+This checkbox disables the kernel extensions of the AirPort card in the NetBoot image.
 
-This setting will force an update of the Kernel Caches.
+This setting will force an update of the kernel cache.
 
 ### Disable Bluetooth
 This checkbox disables the Bluetooth Kernel Extensions from the NetBoot image which result in Bluetooth being disabled.
 
-This setting will force an update of the Kernel Caches.
+This setting will force an update of the kernel cache.
 
 ### Include Ruby
 When this is enabled, the required libraries and binaries will be extracted from the source to enable support for Ruby.
