@@ -20,6 +20,7 @@
 * [[Authentication]]
 * [[Options (DeployStudio)]]
 * [[Imagr Settings]]
+* [Post-Install (NetInstall)](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Post-Install)
 
 ### Templates
 * [[Templates]]
