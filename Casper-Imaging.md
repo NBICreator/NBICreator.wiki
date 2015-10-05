@@ -16,7 +16,7 @@ The Casper Imaging workflow accepts the following sources:
 
 ### Settings
 The following settings are available for Imagr NetInstall images:
-* [[General]]
+* [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
 * [[Options]]
 * [[Extra]]
 * [[Casper Imaging]]
