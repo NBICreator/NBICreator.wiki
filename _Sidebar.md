@@ -27,8 +27,6 @@
 
 ### Related Software
 * [[NetInstall and NetBoot tools]]
-* [[NetBoot Servers]]
-* [[Tools for install and restore]]
 
 ### Troubleshooting
 * [[FAQ]]
