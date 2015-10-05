@@ -2,7 +2,6 @@
 
 ### Introduction
 * [[Getting Started]]
-* [[Terminology]]
 
 ### NetInstall images
 * [[NetInstall]]
