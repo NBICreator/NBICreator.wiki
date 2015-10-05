@@ -19,6 +19,6 @@ The Imagr workflow accepts the following sources:
 ### Settings
 The following settings are available for Imagr NetInstall images:
 * [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
-* [[Options]]
+* [Options](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options)
 * [[Extra]]
 * [[Imagr Settings]]
