@@ -12,7 +12,7 @@
 
 ### Settings
 * [General] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
-* [[Options]]
+* [Options] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options)
 * [[Extra]]
 * [[Advanced]]
 * [[Debug]]
