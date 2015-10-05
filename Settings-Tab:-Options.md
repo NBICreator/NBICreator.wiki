@@ -23,7 +23,7 @@ When this is enabled, the required libraries and binaries will be extracted from
 This setting will extract the required frameworks and binaries from the source and start the SystemUIServer before your main application starts.
 
 The following Menu Extras are included:
-* WiFi (If not [disabled](https://github.com/NBICreator/NBICreator/wiki/Options#disable-wifi))
+* WiFi (If not [disabled](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options#disable-wifi))
 * Clock
 * Keyboard Layout
 * Battery
