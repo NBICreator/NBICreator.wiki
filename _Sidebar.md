@@ -14,12 +14,12 @@
 * [General] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
 * [Options] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options)
 * [Extra] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Extra)
-* [[Advanced]]
-* [[Debug]]
-* [[Runtime]]
-* [[Authentication]]
-* [[Options (DeployStudio)]]
-* [[Imagr Settings]]
+* [Advanced] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Advanced)
+* [Debug] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Debug)
+* [Runtime (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Runtime)
+* [Authentication (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Runtime)
+* [Options (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options-DeployStudio)
+* [Imagr (Imagr)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Imagr)
 * [Post-Install (NetInstall)](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Post-Install)
 
 ### Templates
