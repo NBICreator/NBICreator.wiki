@@ -15,7 +15,7 @@ The NetInstall workflow accepts the following sources:
 
 ### Settings
 The following settings are available for NetInstall images:
-* [[General]]
+* [[General]](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
 
 ### Requirements
 The NetInstall workflow uses a shell script from Apple's System Image Utility to create a NetInstall image. System Image Utility is installed on every Mac and can be found in these locations, depending on OS version:
