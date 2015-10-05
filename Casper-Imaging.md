@@ -12,7 +12,7 @@ The Casper Imaging workflow accepts the following sources:
 | InstallESD.dmg           | Disk Image containing the OS X installer and source files*    |
 | NetInstall Image.nbi     | Existing NetInstall Image                                     |
 
-* This Disk Image can be extracted from an OS X Installer application, or from using this technique: Link to article about extracting InstallESD from internet recovery
+* InstallESD can be extracted from an OS X Installer Application, Recovery Partition or: [Der Flounder: Downloading Lion OS installers for your specific Mac model](https://derflounder.wordpress.com/2012/06/26/downloading-lion-os-installers-for-your-specific-mac-model/)
 
 ### Settings
 The following settings are available for Imagr NetInstall images:
