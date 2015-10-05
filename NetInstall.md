@@ -11,7 +11,7 @@ The NetInstall workflow accepts the following sources:
 | Install OS X Version.app | OS X Installer application from the Mac App Store          |
 | InstallESD.dmg           | Disk Image containing the OS X installer and source files* |
 
-* InstallESD can be extracted from an OS X Installer application, Recovery Partition or: [Der Flounder: Downloading Lion OS installers for your specific Mac model](https://derflounder.wordpress.com/2012/06/26/downloading-lion-os-installers-for-your-specific-mac-model/)
+* InstallESD can be extracted from an OS X Installer Application, Recovery Partition or: [Der Flounder: Downloading Lion OS installers for your specific Mac model](https://derflounder.wordpress.com/2012/06/26/downloading-lion-os-installers-for-your-specific-mac-model/)
 
 ### Settings
 The following settings are available for NetInstall images:
