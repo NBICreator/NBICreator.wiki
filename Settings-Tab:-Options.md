@@ -37,6 +37,4 @@ If you enter a username AND password, this will enable remote management of the 
 ### Use a Network Time Server
 If the checkbox is enabled and a valid IP or hostname is entered in the Network Time Server text field, this will configure the NetInstall image to use the selected Time Server(s).
 
-If you want to add more than one Network Time Server, separate each host with a comma:
-
-    time.apple.com, time.euro.apple.com
+This setting currently only support **one** host to be entered.
