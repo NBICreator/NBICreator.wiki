@@ -13,7 +13,7 @@ Select the version of Imagr.app to be included in the NetInstall image.
 |:---------------|:--------------------------------------------------------------|
 | Latest Release | Latest release will be downloaded from Imagr GitHub page      |
 | Local Version  | A local copy of an Imagr application will be used             |
-| Git Branch     | Download and build latest commit of selected branch           |
+| Git Branch     | Download and build latest commit of selected GitHub branch    |
 | Version Number | Download selected version from the Imagr GitHub Releases page |
 
 ### Configuration URL
