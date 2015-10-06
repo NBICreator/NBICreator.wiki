@@ -15,7 +15,7 @@ The Casper Imaging workflow accepts the following sources:
 * InstallESD can be extracted from an OS X Installer Application, Recovery Partition or: [Der Flounder: Downloading Lion OS installers for your specific Mac model](https://derflounder.wordpress.com/2012/06/26/downloading-lion-os-installers-for-your-specific-mac-model/)
 
 ### Settings
-The following settings are available for Imagr NetInstall images:
+The following settings are available for Casper NetInstall images:
 * [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
 * [Options](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options)
 * [Extra] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Extra)
