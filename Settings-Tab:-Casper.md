@@ -1,7 +1,7 @@
 ## Required Settings
 The Casper workflow require the following settings to create a functional NetInstall image:
 
-*[Casper Imaging App](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Casper#casper-imaging-app)
+[Casper Imaging App](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Casper#casper-imaging-app)
 
 ## Settings
 
