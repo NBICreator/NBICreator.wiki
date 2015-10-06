@@ -15,11 +15,12 @@
 * [Extra] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Extra)
 * [Advanced] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Advanced)
 * [Debug] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Debug)
+* [Post-Install (NetInstall)](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Post-Install)
 * [Runtime (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Runtime)
 * [Authentication (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Runtime)
 * [Options (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options-DeployStudio)
 * [Imagr (Imagr)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Imagr)
-* [Post-Install (NetInstall)](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Post-Install)
+* [Casper (Casper)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Casper)
 
 ### Templates
 * [[Templates]]
