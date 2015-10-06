@@ -1,5 +1,5 @@
 ## Required Settings
-There are no required settings in the tab Extra.
+There are no required settings in the tab Debug.
 
 ## Settings
 
