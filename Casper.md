@@ -19,4 +19,6 @@ The following settings are available for Imagr NetInstall images:
 * [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
 * [Options](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options)
 * [Extra] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Extra)
-* [[Casper Imaging]]
+* [Advanced] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Advanced)
+* [Debug] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Debug)
+* [Casper] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Casper)
