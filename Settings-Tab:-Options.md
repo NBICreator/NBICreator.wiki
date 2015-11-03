@@ -9,7 +9,7 @@ This checkbox disables the kernel extensions of the AirPort card in the NetBoot 
 This setting will force an update of the kernel cache.
 
 ### Disable Bluetooth
-This checkbox disables the Bluetooth Kernel Extensions from the NetBoot image which result in Bluetooth being disabled.
+This checkbox disables the Bluetooth kernel extensions from the NetBoot image which result in Bluetooth being disabled.
 
 This setting will force an update of the kernel cache.
 
