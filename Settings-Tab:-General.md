@@ -49,7 +49,7 @@ This will select the keyboard layout for the NetBoot image. If you also include 
 Availability are two checkboxes that determine how the NetBoot server should handle the NetBoot image.
 
 ##### Enabled
-This setting will normally always be set to on, as it tells the NetBoot server wether this image should be available to clients to boot from.
+This setting will normally always be set to on, as it tells the NetBoot server whether this image should be available to clients to boot from.
 
 ##### Default
 This setting is a little special as you normally select which NetBoot image is the default from your NetBoot server. This checkbox let you enable your current image as a default NetBoot image, however if you already have another default NetBoot image, both will be set to default and that may not be what you expect.
