@@ -3,7 +3,7 @@ DeployStudio is an application that runs in a NetInstall image to help restore d
 
 To read more, visit the DeployStudio website: [www.deploystudio.com](http://www.deploystudio.com)
 
-**Note**: DeployStudio will not work by itself, it will need a repository and a DeployStudio server to serve it's content. NBICreator will only help to create a complete NetInstall image with the DeployStudio application and all required dependencies included. The repository and server will have to be set up separately.
+**Note**: The DeployStudio NetInstall image will not work by itself, it will need a repository and a DeployStudio server to serve it's content. NBICreator will only help to create a complete NetInstall image with the DeployStudio application and all required dependencies included. The repository and server will have to be set up separately.
 
 ### Sources
 The DeployStudio workflow accepts the following sources:
