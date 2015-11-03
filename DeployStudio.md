@@ -20,7 +20,7 @@ The recommended source is an unbooted OS X disk image created with [AutoDMG](htt
 
 ### Settings
 The following settings are available for DeployStudio NetInstall images:
-* [[General]]
-* [[Runtime]]
-* [[Authentication]]
-* [[Options (DeployStudio)]]
+* [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
+* [Runtime (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Runtime)
+* [Authentication (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Runtime)
+* [Options (DeployStudio)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options-DeployStudio)
