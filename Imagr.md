@@ -21,4 +21,4 @@ The following settings are available for Imagr NetInstall images:
 * [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
 * [Options](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Options)
 * [Extra] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Extra)
-* [[Imagr Settings]]
+* [Imagr (Imagr)] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Imagr)
