@@ -13,7 +13,7 @@ This setting will add your selected IP:s as Trusted for the computer that boots 
 
 ### RAM Disks
 
-If a tool or script you include require a directory to be writeable you can define that directory as a RAM Disk. There are two settings you need to define:
+If a tool or script you include require a directory to be writeable you can define that directory as a RAM Disk. There are two settings you need to configure:
 
 * Directory Path
 * RAM Disk size (in MB)
