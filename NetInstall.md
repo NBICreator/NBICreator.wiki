@@ -16,6 +16,7 @@ The NetInstall workflow accepts the following sources:
 ### Settings
 The following settings are available for NetInstall images:
 * [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
+* [Advanced] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Advanced) (Only Trusted NetBoot Servers)
 * [Post-Install](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Post-Install)
 
 ### Requirements
