@@ -1,8 +1,8 @@
 ## Required Settings
 The Imagr workflow require the following settings:
 
-* [Imagr Version](https://github.com/NBICreator/NBICreator/wiki/Imagr-Settings#imagr-version)
-* [Configuration URL](https://github.com/NBICreator/NBICreator/wiki/Imagr-Settings#configuration-url)
+* [Imagr Version](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab%3A-Imagr/#imagr-version)
+* [Configuration URL](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab%3A-Imagr/#configuration-url)
 
 ## Settings
 
