@@ -5,7 +5,18 @@ There are no required settings in the tab Advanced.
 
 ### Trusted NetBoot Servers
 
+In 10.11 Apple introduced [SIP](https://support.apple.com/en-us/HT204899) which prevents NetBooting from servers that are not on your local subnet. The proper solution to this problem is to enable IP helpers in your network, but if that isn't available to you you can use a new tool in 10.11 to specifically tell the computer the IP of a Trusted NetBoot Server. [Apple Documentation](https://support.apple.com/HT205054)
+
+If your restore tool (DeployStudio, Imagr etc.) supports adding Trusted NetBoot Servers I suggest you use their implementation instead as that is more dynamic and easier to maintain and will be available to any NetBoot image using that service.
+
+This setting will add your selected IP:s as Trusted for the computer that boots using the current NetBoot Image.
+
 ### RAM Disks
+
+If a tool or script you include require a directory to be writeable you can define that directory as a RAM Disk. There are two settings you need to define:
+
+* Directory Path
+* RAM Disk size (in MB)
 
 ### Background
 
