@@ -5,7 +5,7 @@ There are no required settings in the tab Debug.
 
 ### Always boot in verbose mode
 
-This checkbox will add the `-v` flag to the `Kernel Flags` key in the **com.apple.Boot.plist** file.
+This checkbox will add the `-v` flag to the `Kernel Flags` key in **com.apple.Boot.plist**.
 
 That causes the NetInstall image to always boot as if you hold down Command-V (Verbose Boot).
 
@@ -15,11 +15,11 @@ This checkbox will create a sparseimage disk image and add a symbolic link from 
 
 This will cause the resulting disk image to be slightly larger as the sparseimage format doesn't perform the same compression as the default read only version.
 
-**NOTE:** If you use a NetBoot server other that Apple's, it may not support the use of a symbolik link. Then you have to enable the next checkbox as well: [Rename sparseimage to dmg instead of creating a symbolic link](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab%3A-Debug/#Rename sparseimage to dmg instead of creating a symbolic link)
+**NOTE:** If you use a NetBoot server other that Apple's, it may not support the use of a symbolik link. Then you have to enable the next checkbox as well: [Rename sparseimage to dmg instead of creating a symbolic link](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab%3A-Debug/#Rename-sparseimage-to-dmg-instead-of-creating-a-symbolic-link)
 
 #### Rename sparseimage to dmg instead of creating a symbolic link
 
-This checkbox will cause the resulting `NetInstall.sparseimage` to be renamed to `NetInstall.dmg`. This setting is used to support NetBoot servers that doesn't follow symbolic links or can't server netinstall disk images.
+This checkbox will cause the resulting `NetInstall.sparseimage` to be renamed to `NetInstall.dmg`. This setting is used to support NetBoot servers that doesn't follow symbolic links or can't serve sparseimage disk images.
 
 **NOTE:** When the sparseimage is renamed with a `.dmg` file extension it will **NOT** be mounted as read/write by Finder. When you need to make changes you have to change the disk image file extension back to `.sparseimage`
 
