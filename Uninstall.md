@@ -2,13 +2,13 @@ If you want to remove every trace of NBICreator from your system, here is a list
 
 ### Remove settings and templates
 
-The application settings are stored as any other application in a plist in the users's Preferences folder:
+The application settings are stored as any other application in a plist in a users's `Preferences` folder:
 
-`~/Library/Preferences/com.github.NBICreator.plist`
+* `~/Library/Preferences/com.github.NBICreator.plist`
 
 Any templates you have saved are stored in the users `Application Support` folder:
 
-`~/Library/Application Support/NBICreator/Templates`
+* `~/Library/Application Support/NBICreator/Templates`
 
 ### Remove cached resources and settings
 
