@@ -9,7 +9,7 @@ In 10.11 Apple introduced [SIP](https://support.apple.com/HT204899) which preven
 
 If your restore tool (DeployStudio, Imagr etc.) supports adding Trusted NetBoot Servers I suggest you use their implementation instead as that is more dynamic and easier to maintain and will be available to any NetBoot image using that service.
 
-This setting will add your selected IP:s as Trusted for the computer that boots using the current NetBoot Image.
+This setting will add your selected IP's as trusted for the computer that boots using the current NetBoot Image.
 
 ### RAM Disks
 
