@@ -34,7 +34,7 @@ NBICreator store cached resources in two locations.
 
 * `~/Library/Application Support/NBICreator/Resources`
 
-In the users `Application Support` folder are downloaded settings stored used to determine what frameworks to extract for Casper and DeployStudio for example. These are stored here to be available when NBICreator is working offline.
+In the users `Application Support` folder, downloaded plist files are stored to determine what frameworks to extract for Casper and DeployStudio.
 
 * `~/Library/Caches/com.github.NBICreator`
 
