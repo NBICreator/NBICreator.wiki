@@ -26,11 +26,13 @@ This cache-folder might get large and doesn't contain anything that can't be re-
 
 Either you open up the application preferences, then you can see how much space the current cache is occupying:
 
+![](https://github.com/NBICreator/NBICreatorResources/blob/master/Screenshots/wiki/uninstall/preferences_cacheFolderSettings.png)
 
-
-There are also the possibility that you canceled an earlier workflow, or quit the application, or a bug might have caught you and the cache is corrupt, then you might want to delete this cache before building a new NBI of the same OS and Build version.
+There is also the possibility that you canceled an earlier workflow, or quit the application, or a bug might have caught you and the cache is corrupt. Then you might want to delete the cache before building a new NBI of the same OS and Build version.
 
 This is most easily done by holding down the Option key when pressing the _Build_ button. This brings up an optional pre-workflow task window that lets you delete the cache folder for either the current source or the entire cache directory.
+
+![](https://github.com/NBICreator/NBICreatorResources/blob/master/Screenshots/wiki/uninstall/buildOptions_cacheFolderSettings.png)
 
 ### Remove temporary resources
 
