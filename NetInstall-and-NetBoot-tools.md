@@ -8,7 +8,7 @@ Link: [bitbucket.org/bruienne/autonbi](https://bitbucket.org/bruienne/autonbi/ov
 ## AutoDSNBI
 Bash script to create DeployStudio NetInstall Images.
 
-Link: [gist.github.com/MagerValp/76aa181cbd2796bab968] (https://gist.github.com/MagerValp/76aa181cbd2796bab968)
+Link: [https://github.com/MagerValp/AutoDSNBI] (https://github.com/MagerValp/AutoDSNBI)
 
 ## AutoCasperNBI
 Application to create NetBoot Images for Casper.
