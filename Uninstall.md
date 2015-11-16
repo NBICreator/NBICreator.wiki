@@ -1,5 +1,23 @@
 If you want to remove every trace of NBICreator from your system, here is a list of the files and folders it creates and uses.
 
+### Remove application
+
+NBICreator itself is a self-contained application, so you only have to delete the `NBICreator.app` application bundle to remove it completely.
+
+However, if you have chosen to install the helper application to enable the ability to create NBIs, you may want to remove the helper application as well. Read below for details.
+
+### Remove helper application
+
+The helper application is installed by the user when clicking the "Install Helper" button within NBICreator. The installation is done by a process called SMJobBless and it installs two items on your hard drive in the following locations:
+
+* `/Library/LaunchDaemons/com.github.NBICreatorHelper.plist`
+
+This file creates a launchd job that registers a MachService for the application to talk to the helper tool. 
+
+* `/Library/PrivilegedHelperTools/com.github.NBICreatorHelper`
+
+This is the actual binary that is launched by launchd when called by the main application.
+
 ### Remove settings and templates
 
 The application settings are stored as any other application in a plist in a users's `Preferences` folder:
@@ -43,21 +61,3 @@ This folder is deleted when the application quits and will be recreated when nee
 `getconf DARWIN_USER_TEMP_DIR`
 
 **NOTE:** The OS also automatically deletes anything in this folder that hasn't been accessed within 3 days.
-
-### Remove application
-
-NBICreator itself is a self-contained application, so you only have to delete the `NBICreator.app` application bundle to remove it completely.
-
-However, if you have chosen to install the helper application to enable the ability to create NBIs, you may want to remove the helper application as well. Read below for details.
-
-### Remove helper application
-
-The helper application is installed by the user when clicking the "Install Helper" button within NBICreator. The installation is done by a process called SMJobBless and it installs two items on your hard drive in the following locations:
-
-* `/Library/LaunchDaemons/com.github.NBICreatorHelper.plist`
-
-This file creates a launchd job that registers a MachService for the application to talk to the helper tool. 
-
-* `/Library/PrivilegedHelperTools/com.github.NBICreatorHelper`
-
-This is the actual binary that is launched by launchd when called by the main application.
