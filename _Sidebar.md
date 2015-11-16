@@ -31,3 +31,4 @@
 
 ### Troubleshooting
 * [[FAQ]]
+* [[Uninstall]]
