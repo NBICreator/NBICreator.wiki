@@ -22,9 +22,11 @@ In the users `Application Support` folder are downloaded settings stored used to
 
 In the users `Caches` folder all extracted and downloaded frameworks, applications and resources are cached if they need to be used again.
 
-This cache-folder might get large and doesn't contain anything that can't won't be re-downloaded or re-extracted. You can get to this folder, and also delete it's content from within the application.
+This cache-folder might get large and doesn't contain anything that can't be re-downloaded or re-extracted. You can get to this folder, and also delete it's content from within the application.
 
 Either you open up the application preferences, then you can see how much space the current cache is occupying:
+
+
 
 There are also the possibility that you canceled an earlier workflow, or quit the application, or a bug might have caught you and the cache is corrupt, then you might want to delete this cache before building a new NBI of the same OS and Build version.
 
