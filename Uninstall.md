@@ -24,7 +24,7 @@ In the users `Caches` folder all extracted and downloaded frameworks, applicatio
 
 This cache-folder might get large and doesn't contain anything that can't be re-downloaded or re-extracted. You can get to this folder, and also delete it's content from within the application.
 
-Either you open up the application preferences, then you can see how much space the current cache is occupying:
+Either you open up the application preferences, there you can see how much space the current cache is occupying. And also show it in Finder or delete it completely:
 
 ![](https://github.com/NBICreator/NBICreatorResources/blob/master/Screenshots/wiki/uninstall/preferences_cacheFolderSettings.png)
 
