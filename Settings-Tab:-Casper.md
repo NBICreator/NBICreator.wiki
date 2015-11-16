@@ -6,7 +6,7 @@ The Casper workflow require the following settings:
 ## Settings
 
 ### Casper Imaging App
-This setting takes the path to the Casper Imaging app to include inte the NetInstall image.
+This setting requires you to select the path to a local copy of `Casper Imaging.app` to include in the NetInstall image.
 
 #### Enable Casper Imaging Debug Mode
 If this checkbox is enabled, it creates a folder called `debug` within the Casper Imaging app's support folder:
