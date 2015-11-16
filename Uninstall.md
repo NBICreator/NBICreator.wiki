@@ -44,7 +44,7 @@ This folder is deleted when the application quits and will be recreated when nee
 
 ### Remove application
 
-NBICreator itself is a self-contained application, so you only have to delete `NBICreator.app` application bundle to remove it completely.
+NBICreator itself is a self-contained application, so you only have to delete the `NBICreator.app` application bundle to remove it completely.
 
 However, if you have chosen to install the helper application to enable the ability to create NBIs, you may want to remove the helper application as well. Read below for details.
 
