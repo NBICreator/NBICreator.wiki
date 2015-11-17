@@ -25,7 +25,11 @@ You can click the question mark to the left below the `Name` text field to see a
 
 *Settings Tabs*
 
-NetInstall only have one settings tab, [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General). 
+NetInstall currently have three settings tabs:
+
+* [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
+* [Advanced] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Advanced) (Only Trusted NetBoot Servers)
+* [Post-Install](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-Post-Install) 
 
 If you want to know more about a particular setting, click on the settings tab name in the right menu here on the wiki to get a detailed explanation of each setting in that tab.
 
