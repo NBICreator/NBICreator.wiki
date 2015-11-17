@@ -1,6 +1,7 @@
 ## Required Settings
-There are no required settings in the tab Options (DeployStudio).
+Every workflow require the following settings to create a functional DeployStudio image:
 
+* [Bonjour or Static host](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab%3A-Runtime#bonjour-or-static-host)
 
 ## Settings
 
