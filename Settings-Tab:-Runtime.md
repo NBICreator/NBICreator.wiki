@@ -1,16 +1,31 @@
 ## Required Settings
 There are no required settings in the tab Options (DeployStudio).
 
+
 ## Settings
 
-### Runtime login
+### Bonjour or Static host
 
-Here you can define a user and password that the runtime application automatically will use to try and login to the DeployStudio server.
+You need to select how the Runtime applications should connect to the DeployStudio host. 
 
-### ARD/VNC user/password
+If you have a static IP or hostname, you can enter those in the `Preferred` and `Alternative` combo box fields. Or if you're NetBoot image will be used in an environment where you doesn't know the hostname of the server, and you have verified that the bonjour broadcasting will reach the computers that will NetBoot, you can select to use Bonjour to find the DeployStudio servers hostname and/or IP.
 
-If you define user and password, screen sharing via ARD or VNC will be enabled, and you can share the screen of the computer NetBooted to the NetInstall image by using the supplied username and password.
+### Custom Title
 
-### Network Time Server
+The text entered in this text field will be displayed at the top of the runtime window.
 
-The hostname entered here will be used as the Network Time Server for the NetInstall image, which may be important for certain workflows, so make sure you use a correct time server hostname.
+### Display Server/Runtime versions mismatch alerts
+
+This checkbox will disable the version alert shown if the NetInstall image contains a different DeployStudio Runtime version than the DeployStudio Server.
+
+### Display Runtime log window by default
+
+If this checkbox is enabled, a log window will be displayed behind the Runtime application showing the progress of your workflows.
+
+### Display Sleep
+
+Enter the number of minutes of inactivity after the screen will automatically turn off. By entering 0 or disabling the checkbox, the screen will never turn off because of inactivity.
+
+### Automatic Reboot
+
+If you enable this setting, you can enter a time in seconds after the workflow completes that the NetBooted computer automatically reboots. If this is disabled, the computer needs to be rebooted manually.
