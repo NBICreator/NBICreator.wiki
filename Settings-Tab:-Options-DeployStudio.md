@@ -15,7 +15,7 @@ When this is enabled, the required libraries and binaries will be copied from th
 
 ### Disable wireless support
 
-This checkbox disables the kernel extensions of the AirPort card in the NetBoot image.
+This checkbox disables the kernel extension for the AirPort card in the NetBoot image.
 
 ### Use SMB1 protocol by default
 
