@@ -36,7 +36,7 @@ If you want to know more about a particular setting, click on the settings tab n
 ## Save a Template
 When you have configured your NetInstall image the way you want it, you should save your settings in a template to be able to reuse them in the future without having to remember all settings and type them in again.
 
-From the Saved Templates menu select "Save As..." and select an appropriate name for your template.
+From the Saved Templates menu select `Save As...` and select an appropriate name for your template.
 
 ## Build
 Click the `Build` button at the bottom of the application to create your NetInstall image.
