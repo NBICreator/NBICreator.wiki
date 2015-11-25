@@ -33,6 +33,6 @@
 * [[FAQ]]
 * [[Uninstall]]
 
-### Development and contributions
+### Development
 * [[Development: Requirements]]
 * [[Development: Getting Started]]
