@@ -34,11 +34,11 @@ NBICreator store cached resources in two locations:
 
 * `~/Library/Application Support/NBICreator/Resources`
 
-In the users `Application Support` folder, downloaded plist files are stored to determine what frameworks to extract for Casper and DeployStudio.
+Here are downloaded plists stored that determine what frameworks to extract for Casper and DeployStudio.
 
 * `~/Library/Caches/com.github.NBICreator`
 
-In the users `Caches` folder all extracted and downloaded frameworks, applications and resources are cached if they need to be used again.
+In this location are all downloaded and extracted frameworks, applications and resources cached for use when running a workflow and stays around if they need to be used again.
 
 This cache-folder might get large and doesn't contain anything that can't be re-downloaded or re-extracted. You can get to this folder, and also delete it's content from within the application.
 
