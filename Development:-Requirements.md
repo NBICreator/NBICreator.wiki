@@ -1,4 +1,4 @@
-## Requirements
+## Development: Requirements
 If you want to compile this project yourself, verify that you have all the requirements listed below.
 
 When you have all requirements, you need to make a few adjustments before the project will compile successfully. Follow this link to learn how to get started: [Development: Getting Started](https://github.com/NBICreator/NBICreator/wiki/Development%3A-Getting-Started)
@@ -11,4 +11,4 @@ If you're a paying member of the [Apple Developer Program](https://developer.app
 
 `Developer ID Application: <Name> (<Certificate OU>)`
 
-_Note: You can make a note of the `<Certificate OU>` as that is required in [this step]() to get started._
+_Make a note of your `<Certificate OU>` as that is required in [this step](https://github.com/NBICreator/NBICreator/wiki/Development%3A-Getting-Started#3-change-signing-certificate) to get started._
