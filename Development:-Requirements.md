@@ -3,7 +3,7 @@ If you want to download and compile this project yourself, verify that you have 
 
 When you've verified you have all requirements, you need to make a few adjustments before the project will compile successfully.
 
-#### Developer Certificate
+#### 1. Developer Certificate
 
 NBICreator uses a helper application to perform it's privileged tasks, and to enable the communication between the main application and the helper, both have to be signed by the same developer certificate.
 
