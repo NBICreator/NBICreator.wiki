@@ -13,7 +13,9 @@ When this is enabled, the required libraries and binaries will be copied from th
 
 ### Custom TCP stack settings
 
-This checkbox modifies the settings in the `sysctl` configuration file to possibly improve tcp performance. The workflow modifies the file at this location on the NetInstall image:
+This checkbox modifies the settings in the `sysctl` configuration file to possibly improve tcp performance. 
+
+The workflow modifies the file at this location on the NetInstall image:
 
 `/etc/sysctl.conf`
 
