@@ -1,7 +1,7 @@
 ## Requirements
-If you want to download and compile this project yourself, you will need to make a few changes described in this post: [Here]. 
+If you want to download and compile this project yourself, verify that you have all the requirements listed below.
 
-But before you do, verify that you have all the requirements listed below.
+When you've verified you have all requirements, you need to make a few adjustments before the project will compile successfully.
 
 #### Developer Certificate
 
@@ -10,4 +10,3 @@ NBICreator uses a helper application to perform it's privileged tasks, and to en
 If you're a paying member of the Apple Developer Program, you have access to multiple certificates, and the one you have to use for this application is the certificate named:
 
 **Developer ID Applicatio: \<Name\> (\<Certificate OU\>)**
-
