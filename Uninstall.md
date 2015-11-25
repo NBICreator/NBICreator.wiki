@@ -12,7 +12,7 @@ The helper application is installed by the user when clicking the "Install Helpe
 
 * `/Library/LaunchDaemons/com.github.NBICreatorHelper.plist`
 
-This file creates a launchd job that registers a MachService for the application to talk to the helper tool. 
+This file creates a launchd job that registers a MachService for the application to talk to the helper. 
 
 * `/Library/PrivilegedHelperTools/com.github.NBICreatorHelper`
 
