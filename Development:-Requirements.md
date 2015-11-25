@@ -1,4 +1,4 @@
-If you want to compile this project yourself, verify that you have all the requirements listed below.
+If you want to compile this project yourself, verify you have all the requirements listed below.
 
 When you have all requirements, you need to make a few adjustments before the project will compile successfully. Follow this link to learn how to get started: [Development: Getting Started](https://github.com/NBICreator/NBICreator/wiki/Development%3A-Getting-Started)
 
