@@ -20,7 +20,7 @@ This is the actual binary that is launched by launchd when called by the main ap
 
 ### Remove settings and templates
 
-The application settings are stored as any other application in a plist in a users's `Preferences` folder:
+The application settings are stored in a plist the users's `Preferences` folder:
 
 * `~/Library/Preferences/com.github.NBICreator.plist`
 
