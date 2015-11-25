@@ -7,6 +7,6 @@ When you have all requirements, you need to make a few adjustments before the pr
 
 NBICreator uses a helper application to perform it's privileged tasks, and to enable the communication between the main application and the helper, both have to be signed by the same developer certificate.
 
-If you're a paying member of the Apple Developer Program, you have access to multiple certificates, and the one you have to use for this application is the certificate named:
+If you're a paying member of the [Apple Developer Program](https://developer.apple.com/programs/), you have access to multiple certificates, and the one you have to use for this application is the certificate named:
 
 `Developer ID Application: <Name> (<Certificate OU>)`
