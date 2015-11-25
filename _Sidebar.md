@@ -32,3 +32,6 @@
 ### Troubleshooting
 * [[FAQ]]
 * [[Uninstall]]
+
+### Development
+* [[Information]]
