@@ -15,7 +15,7 @@ This checkbox will create a sparseimage disk image and add a symbolic link from 
 
 This will cause the resulting disk image to be slightly larger as the sparseimage format doesn't perform the same compression as the default read only version.
 
-**NOTE:** If you use a NetBoot server other that Apple's, it may not support the use of a symbolik link. Then you have to enable the next checkbox as well: [Rename sparseimage to dmg instead of creating a symbolic link](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab%3A-Debug/#Rename-sparseimage-to-dmg-instead-of-creating-a-symbolic-link)
+**NOTE:** If you use a NetBoot server other that Apple's, it may not support the use of a symbolic link. Then you have to enable the next checkbox as well: [Rename sparseimage to dmg instead of creating a symbolic link](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab%3A-Debug/#Rename-sparseimage-to-dmg-instead-of-creating-a-symbolic-link)
 
 #### Rename sparseimage to dmg instead of creating a symbolic link
 
