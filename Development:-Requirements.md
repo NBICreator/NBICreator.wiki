@@ -9,5 +9,5 @@ NBICreator uses a helper application to perform it's privileged tasks, and to en
 
 If you're a paying member of the Apple Developer Program, you have access to multiple certificates, and the one you have to use for this application is the certificate named:
 
-**Developer ID Applicatio: <Name> (<Certificate OU>)**
+**Developer ID Applicatio: \<Name\> (\<Certificate OU\>)**
 
