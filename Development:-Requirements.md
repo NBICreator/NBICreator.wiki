@@ -11,4 +11,4 @@ If you're a paying member of the [Apple Developer Program](https://developer.app
 
 `Developer ID Application: <Name> (<Certificate OU>)`
 
-__Note: You can make a note of the <Certificate OU> as that is required in [this step]() to get started.__
+__Note: You can make a note of the `<Certificate OU>` as that is required in [this step]() to get started.__
