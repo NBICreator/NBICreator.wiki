@@ -30,7 +30,7 @@ Any templates you have saved are stored in the users `Application Support` folde
 
 ### Remove cached resources and settings
 
-NBICreator store cached resources in two locations.
+NBICreator store cached resources in two locations:
 
 * `~/Library/Application Support/NBICreator/Resources`
 
