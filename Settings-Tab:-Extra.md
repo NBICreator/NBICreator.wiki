@@ -4,9 +4,7 @@ There are no required settings in the tab Extra.
 ## Settings
 
 ### Certificates
-Add any certificate you want to import in the system keychain on your NetInstall image.
-
-This feature is still experimental and not fully tested, just implemented for further testing, so anything you discover while using it, please open a issue here on GitHub so I can resolve it.
+Add any certificate you want to import and trust in the system keychain on your NetInstall image.
 
 Import currently supports PEM and DER encoded certificates.
 
