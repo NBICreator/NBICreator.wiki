@@ -37,6 +37,9 @@ This slider works just like the slider in system preferences, and set the timeou
 If you enter a username AND password, this will enable remote management of the NetInstall image when booted. You can connect using either a VNC client or Apple Remote Desktop.
 
 ### Use a Network Time Server
-If the checkbox is enabled and valid IP addresses and/or hostnames was entered, this will configure the NetInstall image to use the selected Time Server(s).
+If the checkbox is enabled and you entered valid IP and/or hostnames, this will configure the NetInstall image to use the selected Network Time Server(s).
 
-If you want to add multiple hosts, separate them using comma `,`. Whitespace before or after a host or IP will be ignored.
+##### Multiple NTP hosts
+If you want to add multiple hosts, separate them using comma `,`
+
+Whitespace before or after a host or IP will be ignored.
