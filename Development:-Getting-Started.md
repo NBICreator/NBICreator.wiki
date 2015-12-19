@@ -1,11 +1,13 @@
-#### 1. Copy the latest branch
+#### 1. Copy the latest branch and all submodules
 
-`git stuff`
+Move to the directory you want the cloned project to be created in:
 
-#### 2. Copy all git submodules
+`cd ~/Documents`
 
-`git stuff`
+Clone the project including all submodules:
 
-#### 3. Change signing certificate
+`git clone --recursive https://github.com/NBICreator/NBICreator`
+
+#### 2. Build
 
 `Xcode stuff`
