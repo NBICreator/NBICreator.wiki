@@ -8,6 +8,4 @@ NBICreator uses a helper application to perform it's privileged tasks, and to en
 
 If you're a paying member of the [Apple Developer Program](https://developer.apple.com/programs/), you have access to multiple certificates, and the one you have to use for this application is the certificate named:
 
-`Developer ID Application: <Name> (<Certificate OU>)`
-
-_Make a note of your `<Certificate OU>` as that is required in [this step](https://github.com/NBICreator/NBICreator/wiki/Development%3A-Getting-Started#3-change-signing-certificate) to get started._
+`Mac Developer: <Name> (<Certificate OU>)`
