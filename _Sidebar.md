@@ -7,7 +7,6 @@
 * [[NetInstall]]
 * [[DeployStudio]]
 * [[Imagr]]
-* [[Casper]]
 
 ### Settings
 * [General] (https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General)
