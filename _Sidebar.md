@@ -34,4 +34,3 @@
 
 ### Development
 * [[Development: Requirements]]
-* [[Development: Getting Started]]
