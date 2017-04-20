@@ -15,7 +15,7 @@ To create a NetInstall image, you need an OS X Installer from the Mac App Store 
 If you have an OS X Installer downloaded on your computer, you can select it from the pop-up menu or drag and drop it onto the source field.
 
 ## Configure Settings
-Different settings are available for the different NBI types, but the [General](https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General) settings tab will be the same for all NBI types as those settings are generic NBI settings and not tied to any special functions within the NBI.
+Different settings are available for the different NBI types, but the [General(https://github.com/NBICreator/NBICreator/wiki/Settings-Tab:-General) settings tab will be the same for all NBI types as those settings are generic NBI settings and not tied to any special functions within the NBI.
 
 *Variables*
 
